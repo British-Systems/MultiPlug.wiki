@@ -1,5 +1,7 @@
 # Installation
 ## Windows
+Use the following installer
+
 [MultiPlug-2.2-install.exe](https://github.com/British-Systems/MultiPlug/raw/master/Windows/221/MultiPlug-2.2-install.exe)
 ## Linux
 ### Option 1 - Add to Debian Repository
