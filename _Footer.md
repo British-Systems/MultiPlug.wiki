@@ -1,1 +1,1 @@
-© British Systems 2020 All right reserved.
+© 2020 Great British Systems Ltd
