@@ -59,3 +59,14 @@ Optionally MultiPlug can be run from the command line using the following comman
 * C:\Program Files (x86)\British Systems\MultiPlug
 ## Linux
 * /usr/bin/multiplug/
+
+# Log and Configuration Files
+* diag/MultiPlug.log
+* diag/MultiPlug.EN.log
+* config/MultiPlug.config
+* config/MultiPlug.ACL.config
+* config/MultiPlug.Theme.config
+* config/License.xml
+
+
+
