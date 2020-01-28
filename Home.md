@@ -61,14 +61,14 @@ Optionally MultiPlug can be run from the command line using the following comman
 * /usr/bin/multiplug/
 
 # Log and Configuration Files
-### diag/MultiPlug.log
+### /diag/MultiPlug.log
 Encoded log file that isn't intended for user use.
-* diag/MultiPlug.EN.log
+### /diag/MultiPlug.EN.log
 Compiled log file of MultiPlug.log into the local language. This is created on-demand following a user command.
-* config/MultiPlug.config
-* config/MultiPlug.ACL.config
-* config/MultiPlug.Theme.config
-* config/License.xml
+### /config/MultiPlug.config
+### /config/MultiPlug.ACL.config
+### /config/MultiPlug.Theme.config
+### /config/License.xml
 
 
 
