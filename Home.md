@@ -69,7 +69,8 @@ Compiled log file of MultiPlug.log into the local language. This is created on-d
 ### /config/MultiPlug.ACL.config
 ### /config/MultiPlug.Theme.config
 ### /config/License.xml
-### /MultiPlug.local
+### /MultiPlug.lock
+Indicate Multiplug is running if the XML 'heartbeat' attribute isn't more than the heartbeat 'interval' attribute. If it is, this indicates that this is a Orphan file and will be refreshed on next start. Orphan files are caused by the lack of a safe shutdown previously. Changing the 'state' attribute to 'shutdown' is action the shutdown procedure.
 
 
 
