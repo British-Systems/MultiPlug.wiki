@@ -19,7 +19,7 @@ Run the following commands:
 * wget [https://raw.githubusercontent.com/british-systems/multiPlug-apt/master/multiplug-2.2.59.deb](https://raw.githubusercontent.com/british-systems/multiPlug-apt/master/multiplug-2.2.59.deb)
 * sudo apt install ./multiplug-2.2.59.deb
 
-# Start up and Shutdown commands
+# Start up and Shutdown Services
 ## Windows
 By default MultiPlug runs as a Windows Service
 
@@ -45,5 +45,10 @@ By default MultiPlug runs as a Linux daemon
 * sudo systemctl start multiplug.service
 * sudo systemctl stop multiplug.service
 
-
+# Start up Commands
+Optionally MultiPlug can be run from the command line using the following commands while the service (above) isn't running. Logging will be outputted to the console using the -trace argument. Striking the return key will call the Shutdown procedure.
+## Windows
+* MultiPlug.CLI.exe start -trace
+## Linux
+* sudo mono MultiPlug.CLI.exe start -trace
 
