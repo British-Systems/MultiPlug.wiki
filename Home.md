@@ -48,13 +48,13 @@ By default MultiPlug runs as a Linux daemon
 * sudo systemctl stop multiplug.service
 
 # Start up Commands
-Optionally MultiPlug can be run from the command line using the following commands while the service (above) isn't running. Logging will be outputted to the console using the -trace argument. Striking the return key will call the Shutdown procedure. Change Directory (cd) into the Default Installation Directory
+Optionally MultiPlug can be run from the command line using the following commands while the service (above) isn't running. Logging will be outputted to the console using the -trace argument. Striking the return key will call the Shutdown procedure. Change Directory (cd) into the default installation directory prior to running these commands.
 ## Windows
 * MultiPlug.CLI.exe start -trace
 ## Linux
 * sudo mono MultiPlug.CLI.exe start -trace
 
-# Default Installation Directory
+# Default Installation (Home) Directory
 ## Windows
 * C:\Program Files (x86)\British Systems\MultiPlug
 ## Linux
