@@ -69,6 +69,7 @@ Compiled log file of MultiPlug.log into the local language. This is created on-d
 ### /config/MultiPlug.ACL.config
 ### /config/MultiPlug.Theme.config
 ### /config/License.xml
+### /MultiPlug.local
 
 
 
