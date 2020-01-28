@@ -23,14 +23,16 @@ Run the following commands:
 ## Windows
 By default MultiPlug runs as a Windows Service
 
-**Run as Administrator** to start and stop the service from the command line
+### Start or Stop the service after startup
+Run the appropriate command below **as Administrator**
 * net start multiplug
 * net stop multiplug
 
-You can also open the Windows Services GUI using the command line command
+You can also open the Windows Services GUI using the command
 * services.msc
 
-To Add or Remove the Windows Service run the appropriate command 
+### Add or Remove the Windows Service to run on startup
+Run the appropriate command below 
 * sc.exe create MultiPlug binPath= "C:\Program Files (x86)\British Systems\MultiPlug\MultiPlug.Service.exe"
 * sc.exe delete MultiPlug
 
