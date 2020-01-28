@@ -12,7 +12,7 @@ To install MultiPlug run the following command:
 * sudo apt-get install multiplug
 * Multiplug will boot and on system startup, to access it use a web browser and IP address of the device
 ### Option 2
-
+[multiplug-2.2.59.deb](https://raw.githubusercontent.com/british-systems/multiPlug-apt/blob/master/multiplug-2.2.59.deb)
 
 # Start up and Shutdown commands
 ## Windows
