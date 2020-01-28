@@ -36,14 +36,12 @@ To Add or Remove the Windows Service run the appropriate command
 
 ## Linux
 By default MultiPlug runs as a Linux daemon
-### Add MultiPlug as a service
-* sudo systemctl daemon-reload
+### Enable or Disable the daemon on Linux startup
 * sudo systemctl enable multiplug.service
-* sudo systemctl start multiplug.service
-### Remove MultiPlug as a service
-* sudo systemctl stop multiplug.service
 * sudo systemctl disable multiplug.service
+### Start or Stop the daemon after startup
+* sudo systemctl start multiplug.service
+* sudo systemctl stop multiplug.service
 
-# Run from the Command line
-* 
+
 
