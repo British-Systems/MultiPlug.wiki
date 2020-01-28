@@ -30,6 +30,10 @@ By default MultiPlug runs as a Windows Service
 You can also open the Windows Services GUI using the command line command
 * services.msc
 
+To Add or Remove the Windows Service run the appropriate command 
+* sc.exe create MultiPlug binPath= "C:\Program Files (x86)\British Systems\MultiPlug\MultiPlug.Service.exe"
+* sc.exe delete MultiPlug
+
 ## Linux
 By default MultiPlug runs as a Linux daemon
 ### Add MultiPlug as a service
