@@ -21,15 +21,24 @@ Run the following commands:
 
 # Start up and Shutdown commands
 ## Windows
+By default MultiPlug runs as a Windows Service
 
-### Linux
+**Run as Administrator** to start and stop the service from the command line
+* net start multiplug
+* net stop multiplug
+
+You can also open the Windows Services GUI using the command line command
+* services.msc
+
+## Linux
+By default MultiPlug runs as a Linux daemon
 ### Add MultiPlug as a service
-* systemctl daemon-reload
-* systemctl enable multiplug.service
-* systemctl start multiplug.service
-### ## Remove MultiPlug as a service
-* systemctl stop multiplug.service
-* systemctl disable multiplug.service
+* sudo systemctl daemon-reload
+* sudo systemctl enable multiplug.service
+* sudo systemctl start multiplug.service
+### Remove MultiPlug as a service
+* sudo systemctl stop multiplug.service
+* sudo systemctl disable multiplug.service
 
 # Run from the Command line
 * 
