@@ -1,6 +1,6 @@
 Default Installation (Home) Directory are as follows
 ## Windows
-* C:\Program Files (x86)\British Systems\MultiPlug
+* C:\Program Files (x86)\MultiPlug\Server
 ## Linux
 * /usr/local/bin/multiplug/
 
