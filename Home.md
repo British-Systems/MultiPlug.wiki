@@ -6,7 +6,7 @@ Download the following installer
 ## Linux
 ### Option 1 - Add to Debian Repository
 To add MultiPlug Debian Repository to your instance of Linux Add the following line to **/etc/apt/sources.list** (Only need to do this once)
-* deb [trusted=yes] http://apt.multiplug.app ./
+* deb [trusted=yes] https://apt.multiplug.app ./
 
 Run the following command:
 * sudo apt update
