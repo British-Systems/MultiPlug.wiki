@@ -7,8 +7,10 @@ Default Installation (Home) Directory are as follows
 # Log and Configuration Files
 ### /diag/MultiPlug.log
 Encoded log file that isn't intended for user use.
-### /diag/MultiPlug.EN.log
-Compiled log file of MultiPlug.log into the local language. This is created on-demand following a user command.
+### /diag/MultiPlug.EN.def
+The local language definition file that is used to compile the Encoded log file into the human friendly MultiPlug-MultiPlug.EN.txt.
+### /diag/MultiPlug-MultiPlug.EN.txt
+The compiled log file of MultiPlug.log into the local language defined by MultiPlug.EN.def. This is created on-demand following a user command.
 ### /config/MultiPlug.config
 The global configuration file
 ### /config/MultiPlug.ACL.config
