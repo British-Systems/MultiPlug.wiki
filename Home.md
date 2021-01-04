@@ -1,7 +1,6 @@
 # Webpage
 * The home of MultiPlug is [multiplug.app](https://www.multiplug.app)
-
-*[Installation](Installation)
+* [Installation](Installation)
 
 # Start up and Shutdown Services
 ## Windows
