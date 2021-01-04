@@ -18,7 +18,7 @@ Multiplug will boot and on system startup, to access it use a web browser and IP
 ### Option 2 - Manually download
 Change the following version numbers to latest which can be found [here](https://github.com/British-Systems/MultiPlug-APT).
 Run the following commands:
-* wget [https://apt.multiPlug.app/multiplug-2.2.68.deb](https://apt.multiPlug.app/multiplug-2.2.68.deb)
+* wget [https://apt.multiplug.app/multiplug-2.2.68.deb](https://apt.multiplug.app/multiplug-2.2.68.deb)
 * sudo apt install ./multiplug-2.2.59.deb
 
 # Start up and Shutdown Services
