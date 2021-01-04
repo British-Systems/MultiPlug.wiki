@@ -1,4 +1,4 @@
-At runtime MultiPlug creates an encoded log file and optionally MultiPlug Extensions can create their own.
+At runtime MultiPlug creates an encoded log file and optionally MultiPlug Extensions can create their own. The encoded log file should be compiled before it can be read by a user. 
 
 # Compiling an Encoded Log File
 * Using the command line cd (Change Directory) into the MultiPlug [home directory](Home-Directories) 
