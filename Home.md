@@ -7,7 +7,7 @@ Download the following installer
 [MultiPlug-2.2-install.exe](https://downloads.multiplug.app/Windows/221/MultiPlug-2.2-install.exe)
 ## Linux
 ### Option 1 - Add to Debian Repository
-To add MultiPlug Debian Repository to your instance of Linux Add the following line to **/etc/apt/sources.list** (Only need to do this once)
+To add MultiPlug Debian Repository to your instance of Linux Add the following line to **/etc/apt/sources.list** (This only needs to be done once)
 * deb [trusted=yes] https://apt.multiplug.app ./
 
 Run the following command:
