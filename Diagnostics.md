@@ -1,6 +1,6 @@
 # Compiling an Encoded Log File
-* Using the command line cd (Change Directory) in the MultiPlug [home directory](Home-Directories) 
-* Use the command MultiPlug.CLI.exe compile
+* Using the command line cd (Change Directory) into the MultiPlug [home directory](Home-Directories) 
+* Use the command 'MultiPlug.CLI.exe compile'
 
 # MultiPlug Core Log Files
 ### /diag/MultiPlug.log
