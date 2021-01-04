@@ -2,7 +2,8 @@ At runtime MultiPlug creates an encoded log file and optionally MultiPlug Extens
 
 # Compiling an Encoded Log File
 * Using the command line cd (Change Directory) into the MultiPlug [home directory](Home-Directories) 
-* Use the command 'MultiPlug.CLI.exe compile'
+* On Windows use the command 'MultiPlug.CLI.exe compile'
+* On Linux use the command 'sudo mono MultiPlug.CLI.exe compile'
 
 # MultiPlug Core Log Files
 ### /diag/MultiPlug.log
