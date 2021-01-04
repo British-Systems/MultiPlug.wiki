@@ -1,5 +1,6 @@
 # Webpage
 * The home of MultiPlug is [multiplug.app](https://www.multiplug.app)
+# Documentation
 * [Installation](Installation)
 * [Startup and Shutdown](Startup-and-Shutdown)
 * [Diagnostics](Diagnostics)
