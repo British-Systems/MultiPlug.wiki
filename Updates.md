@@ -16,3 +16,7 @@ If MultiPlug is running on Linux and was installed using the Repository (https:/
 # Within MultiPlug
 Updates can be conducted via the web browser:
 * `multiplug.local/settings/update/` (replace multiplug.local with the multiplug IP Address)
+
+# Via the Windows Discovery App and SSH
+The [Windows Discovery](Discovery) App allows you to update the MultiPlug instance via SSH. This is mainly targeted at Linux installations.
+
