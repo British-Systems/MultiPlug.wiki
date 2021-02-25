@@ -6,9 +6,9 @@ You can update both the MultiPlug Core and any extensions via the command line w
 
 # Via APT
 If MultiPlug is running on Linux and was installed using the Repository (https://apt.multiplug.app) you can run the following commands at the command line.
-* sudo apt update
-* sudo apt-get install --only-upgrade multiplug
+* `sudo apt update`
+* `sudo apt-get install --only-upgrade multiplug`
 
 # Within MultiPlug
 Updates can be conducted via the web browser:
-* multiplug.local/settings/update/ (replace multiplug.local with the multiplug IP Address)
+* `multiplug.local/settings/update/` (replace multiplug.local with the multiplug IP Address)
