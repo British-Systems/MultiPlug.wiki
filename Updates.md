@@ -5,6 +5,7 @@ You can update both the MultiPlug Core and any extensions via the command line w
 
 OR
 * Run `MultiPlug.CLI.exe update -c` to update the MultiPlug Core
+
 The latest version will be downloaded from the internet.
 
 # Via APT
