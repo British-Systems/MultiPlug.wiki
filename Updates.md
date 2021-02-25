@@ -3,6 +3,7 @@ You can update both the MultiPlug Core and any extensions via the command line w
 * Navigate to the MultiPlug [Home Directory](Home-Directories).
 * Run `MultiPlug.CLI.exe update -e MultiPlug.Ext.MPLib` (replace to MultiPlug.Ext.MPLib with the Extension assembly name) update an Extension OR
 * Run `MultiPlug.CLI.exe update -c` to update the MultiPlug Core
+The latest version will be downloaded from the internet.
 
 # Via APT
 If MultiPlug is running on Linux and was installed using the Repository (https://apt.multiplug.app) you can run the following commands at the command line.
