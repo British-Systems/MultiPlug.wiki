@@ -10,5 +10,6 @@
 * [Discovery](Discovery)
 
 ## Developers
+* Install [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/)
 
 
