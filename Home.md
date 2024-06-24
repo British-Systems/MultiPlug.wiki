@@ -10,6 +10,6 @@
 * [Discovery](Discovery)
 
 ## Developers
-* [REST API](REST API)
+* [REST API](REST-API)
 
 
