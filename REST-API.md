@@ -69,14 +69,14 @@ Permissions are User level
 ### Side Load
 * POST `multiplug/sideload`
 
-## Environment
+### Environment
 * GET `multiplug/environment`
 
-## Setup
+### Setup
 * GET POST `multiplug/setup`
 * POST `multiplug/setup/license`
 
-## Permissions
+### Permissions
 * GET `multiplug/permissions`
 * POST `multiplug/permissions/add`
 * POST `multiplug/permissions/remove`
