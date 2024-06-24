@@ -3,7 +3,6 @@
 ## Documentation
 * [Installation](Installation)
 * [Startup and Shutdown](Startup-and-Shutdown)
-* [Setup](Setup)
 * [Diagnostics](Diagnostics)
 * [Updates](Updates)
 * [Home Directories](Home-Directories)
