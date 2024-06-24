@@ -1,5 +1,7 @@
 ### JavaScript Includes
 * [MultiPlug.Ext.MPLib](https://github.com/british-systems/MultiPlug.Ext.MPLib) provides JavaScript libraries to connect to the MultiPlug Web Socket.
+* @Model.Extension.GetSubscriptionByGuid("") allows you to lookup a static, known value, to a runtime dynamic value.
+* A Subscription is made via the Http Response Controller and the page will only receive these Event IDs
 
 ### Example Html and .Net Razor Code (.cshtml)
 ```
@@ -17,9 +19,45 @@
     $(document).ready(function () {
       $.connection.wS.on("Send", function (id, Group) {
         EVENT CODE GOES HERE
+        if( id == '@Model.Extension.GetSubscriptionByGuid("TheAlias")')
+        {
+          EVENT CODE GOES HERE
+        }
       });
     });
   </script>
 </body>
 </html>
+```
+
+### Example .Net C# Http Response Controller
+```
+[HttpEndpointType(HttpEndpointType.App)]
+[ViewAs(ViewAs.FullScreen)]
+[Name("A Hello World App")]
+public class HelloWorldApp : Controller
+{
+}
+
+public class HomeController : HelloWorldApp
+{
+  public HomeController()
+  {
+  }
+
+  public Response Get()
+  {
+    return new Response
+    {
+      Subscriptions = new Subscription[]
+      {
+        new Subscription { Guid = "TheAlias", Id = "TheCurrentEventId" },
+      },
+      Model = new AEmptyModel
+      {
+      },
+        Template = "TemplateName"
+    }    
+}
+```
 
