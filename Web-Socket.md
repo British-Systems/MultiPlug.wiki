@@ -1,6 +1,10 @@
+### MultiPlug Websocket
+
 _A WebSocket is a computer communications protocol, providing a simultaneous two-way communication channel over a single Transmission Control Protocol (TCP) connection._
 
 _WebSocket is distinct from HTTP used to serve most webpages. Although they are different, RFC states that WebSocket "is designed to work over HTTP ports 443 and 80 as well as to support HTTP proxies and intermediaries", thus making it compatible with HTTP. To achieve compatibility, the WebSocket handshake uses the HTTP Upgrade header to change from the HTTP protocol to the WebSocket protocol._
+
+* MultiPlug uses a Web Socket to update the User Interface with Live data. The Web Socket can also be connected to via Desktop Applications.
 
 ### JavaScript Includes
 * [MultiPlug.Ext.MPLib](https://github.com/british-systems/MultiPlug.Ext.MPLib) provides JavaScript libraries to connect to the MultiPlug Web Socket.
