@@ -77,9 +77,9 @@ Permissions are User level
 * POST `multiplug/setup/license`
 
 ## Permissions
-GET `multiplug/permissions`
-POST `multiplug/permissions/add`
-POST `multiplug/permissions/remove`
+* GET `multiplug/permissions`
+* POST `multiplug/permissions/add`
+* POST `multiplug/permissions/remove`
 
 ### Housekeeping
 * GET `multiplug/housekeeping/files/extensions/{extension}/view/{file}`
