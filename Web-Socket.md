@@ -56,7 +56,7 @@ public class HomeController : HelloWorldApp
       Model = new AEmptyModel
       {
       },
-        Template = "TemplateName"
+      Template = "TemplateName"
     }    
 }
 ```
