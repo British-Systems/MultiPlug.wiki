@@ -99,7 +99,7 @@ Permissions are User level
  "message: "OK"
 ]
 ```
-### Response Codes
+### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request`
 ### User Permissions
