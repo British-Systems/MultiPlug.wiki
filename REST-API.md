@@ -102,6 +102,8 @@ Permissions are User level
 ### Response Codes
 * `200` `OK`
 * `400` `Bad Request`
+### User Permissions
+* Enable or Disable Extensions
 ***
 
 
