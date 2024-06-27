@@ -6,11 +6,11 @@ Permissions are User level
 
 ## REST URLs
 ### Extensions
-* POST `multiplug/extensions/remove`
-* POST `multiplug/extensions/load`
-* POST `multiplug/extensions/unload`
 * POST `multiplug/extensions/enable`
 * POST `multiplug/extensions/disable`
+* POST `multiplug/extensions/load`
+* POST `multiplug/extensions/unload`
+* POST `multiplug/extensions/remove`
 
 ### HTTPEndpoints
 * GET `multiplug/httpendpoints/apps`
@@ -86,5 +86,24 @@ Permissions are User level
 * POST `multiplug/housekeeping/files/extensions/{extension}/delete/{file}`
 * GET `multiplug/housekeeping/files/system/view/{file}`
 * POST `multiplug/housekeeping/files/system/delete/{file}`
+
+## Extensions
+### URL
+`POST` `multiplug/extensions/enable`
+### Data
+`String` `extension`
+### JSON Response Example
+```
+[
+ "code": 200,
+ "message: "OK"
+]
+```
+### Response Codes
+* `200` `OK`
+* `400` `Bad Request`
+***
+
+
 
 
