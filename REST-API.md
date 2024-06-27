@@ -5,7 +5,7 @@ Generally the REST API is called via a User Action but can also be called from a
 Permissions are User level
 
 ## REST URLs
-### Extensions
+### [Extensions](#Extensions)
 * POST `multiplug/extensions/enable`
 * POST `multiplug/extensions/disable`
 * POST `multiplug/extensions/load`
