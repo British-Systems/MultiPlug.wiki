@@ -15,7 +15,7 @@ Enables an Extension
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request`
-### User Permissions
+### User Permissions Required
 * `Extensions: Enable or Disable`
 
 ## Extensions Disable
@@ -35,6 +35,6 @@ Disables an Extension
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request`
-### User Permissions
+### User Permissions Required
 * `Extensions: Enable or Disable`
 ***
