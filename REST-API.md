@@ -13,8 +13,8 @@ Permissions are User level
 * `POST` `multiplug/extensions/remove`
 
 ### [HTTPEndpoints](REST-API-HTTPEndpoints)
-* GET `multiplug/httpendpoints/apps`
-* GET `multiplug/httpendpoints/settings`
+* `GET` `multiplug/httpendpoints/apps`
+* `GET` `multiplug/httpendpoints/settings`
 
 ### Diagnostics
 * GET `multiplug/diagnostics/logs/system/view`
