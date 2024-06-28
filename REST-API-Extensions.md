@@ -55,9 +55,14 @@ Loads an Extension
 `String` `extension`
 ### JSON Response Example
 ```
-[
- TODO TODO TODO
-]
+{
+    "assemblyName": "MultiPlug.Ext.Network.HTTP",
+    "friendlyName": "Network HTTP",
+    "enabled": true,
+    "loaded": true,
+    "status": "Loaded",
+    "assemblyVersion": null
+}
 ```
 ### HTTP Response Codes
 * `200` `OK`
