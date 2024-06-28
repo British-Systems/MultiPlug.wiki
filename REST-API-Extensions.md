@@ -16,8 +16,12 @@ Enables an Extension
 ### JSON Response Example
 ```
 {
- "code": 200,
- "message: "OK"
+    "assemblyName": "MultiPlug.Ext.MPLib",
+    "assemblyVersion": "1.0.9.0",
+    "friendlyName": "MPLib",
+    "enabled": true,
+    "loaded": true,
+    "status": "Started"
 }
 ```
 ### HTTP Response Codes
@@ -36,8 +40,12 @@ Disables an Extension
 ### JSON Response Example
 ```
 {
- "code": 200,
- "message: "OK"
+    "assemblyName": "MultiPlug.Ext.MPLib",
+    "assemblyVersion": "1.0.9.0",
+    "friendlyName": "MPLib",
+    "enabled": false,
+    "loaded": true,
+    "status": "Started"
 }
 ```
 ### HTTP Response Codes
