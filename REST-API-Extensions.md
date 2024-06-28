@@ -60,7 +60,7 @@ Loads an Extension
 ### User Permissions Required
 * `Extensions: Load or Unload`
 
-## Extensions Load
+## Extensions UnLoad
 ### Description
 Unloads an Extension
 ### URL
