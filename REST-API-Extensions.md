@@ -15,10 +15,10 @@ Enables an Extension
 `String` `extension`
 ### JSON Response Example
 ```
-[
+{
  "code": 200,
  "message: "OK"
-]
+}
 ```
 ### HTTP Response Codes
 * `200` `OK`
@@ -35,10 +35,10 @@ Disables an Extension
 `String` `extension`
 ### JSON Response Example
 ```
-[
+{
  "code": 200,
  "message: "OK"
-]
+}
 ```
 ### HTTP Response Codes
 * `200` `OK`
@@ -74,9 +74,14 @@ Unloads an Extension
 `String` `extension`
 ### JSON Response Example
 ```
-[
- TODO TODO TODO
-]
+{
+    "assemblyName": "MultiPlug.Ext.Network.HTTP",
+    "friendlyName": "",
+    "enabled": true,
+    "loaded": false,
+    "status": "Unloaded",
+    "assemblyVersion": null
+}
 ```
 ### HTTP Response Codes
 * `200` `OK`
