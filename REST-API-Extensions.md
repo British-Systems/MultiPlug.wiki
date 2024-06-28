@@ -1,3 +1,5 @@
+[<< Back to REST API Home](REST API)
+
 ## Extensions Enable
 ### Description
 Enables an Extension
