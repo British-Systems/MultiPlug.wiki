@@ -112,12 +112,12 @@ Removes (Deletes) an Extension on next system restart
 ### JSON Response Example
 ```
 {
-    "assemblyName": "MultiPlug.Ext.Network.HTTP",
-    "assemblyVersion": "1.0.10.0",
+    "assemblyName": "MultiPlug.Ext.MPLib",
+    "assemblyVersion": "1.0.9.0",
     "friendlyName": "",
-    "enabled": true,
+    "enabled": false,
     "loaded": false,
-    "status": "Unloaded"
+    "status": "Unloaded. Pending Deletion"
 }
 ```
 ### HTTP Response Codes
