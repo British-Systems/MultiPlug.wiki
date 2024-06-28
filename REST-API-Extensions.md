@@ -3,7 +3,7 @@
 * [Enable](#extensions-enable)
 * [Disable](#extensions-disable)
 * [Load](#extensions-load)
-* [UnLoad](#extensions-unload)
+* [Unload](#extensions-unload)
 * [Remove](#extensions-remove)
 
 ## Extensions Enable
@@ -65,7 +65,7 @@ Loads an Extension
 ### User Permissions Required
 * `Extensions: Load or Unload`
 
-## Extensions UnLoad
+## Extensions Unload
 ### Description
 Unloads an Extension
 ### URL
