@@ -1,3 +1,4 @@
+## Extensions Enable
 ### URL
 `POST` `multiplug/extensions/enable`
 ### Data
@@ -14,7 +15,8 @@
 * `400` `Bad Request`
 ### User Permissions
 * Enable or Disable Extensions
-***
+
+## Extensions Disable
 ### URL
 `POST` `multiplug/extensions/disable`
 ### Data
