@@ -51,8 +51,26 @@ Loads an Extension
 ### JSON Response Example
 ```
 [
- "code": 200,
- "message: "OK"
+ TODO TODO TODO
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request`
+### User Permissions Required
+* `Extensions: Load or Unload`
+
+## Extensions Load
+### Description
+Unloads an Extension
+### URL
+`POST` `multiplug/extensions/unload`
+### Data
+`String` `extension`
+### JSON Response Example
+```
+[
+ TODO TODO TODO
 ]
 ```
 ### HTTP Response Codes
