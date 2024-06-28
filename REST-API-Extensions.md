@@ -79,3 +79,21 @@ Unloads an Extension
 ### User Permissions Required
 * `Extensions: Load or Unload`
 
+## Extensions Remove
+### Description
+Removes (Deletes) an Extension on next system restart
+### URL
+`POST` `multiplug/extensions/remove`
+### Data
+`String` `extension`
+### JSON Response Example
+```
+[
+ TODO TODO TODO
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request`
+### User Permissions Required
+* `Extensions: Remove`
