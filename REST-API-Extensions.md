@@ -1,9 +1,9 @@
 [<<- Back to REST API Home](REST-API)
-* [Extensions Enable](#extensions-enable)
-* [Extensions Disable](#extensions-disable)
-* [Extensions Load](#extensions-load)
-* [Extensions UnLoad](#extensions-unload)
-* [Extensions Remove](#extensions-remove)
+* [Enable](#extensions-enable)
+* [Disable](#extensions-disable)
+* [Load](#extensions-load)
+* [UnLoad](#extensions-unload)
+* [Remove](#extensions-remove)
 
 ## Extensions Enable
 ### Description
