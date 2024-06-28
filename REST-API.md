@@ -12,7 +12,7 @@ Permissions are User level
 * `POST` `multiplug/extensions/unload`
 * `POST` `multiplug/extensions/remove`
 
-### HTTPEndpoints
+### [HTTPEndpoints](REST-API-HTTPEndpoints)
 * GET `multiplug/httpendpoints/apps`
 * GET `multiplug/httpendpoints/settings`
 
