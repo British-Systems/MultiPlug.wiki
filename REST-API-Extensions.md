@@ -85,7 +85,7 @@ Unloads an Extension
     "enabled": true,
     "loaded": false,
     "status": "Unloaded",
-    "assemblyVersion": null
+    "assemblyVersion": "1.0.10.0"
 }
 ```
 ### HTTP Response Codes
@@ -109,7 +109,7 @@ Removes (Deletes) an Extension on next system restart
     "enabled": true,
     "loaded": false,
     "status": "Unloaded",
-    "assemblyVersion": null
+    "assemblyVersion": "1.0.10.0"
 }
 ```
 ### HTTP Response Codes
