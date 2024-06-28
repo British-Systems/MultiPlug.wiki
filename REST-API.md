@@ -6,11 +6,11 @@ Permissions are User level
 
 ## REST URLs
 ### [Extensions](REST-API-Extensions)
-* POST `multiplug/extensions/enable`
-* POST `multiplug/extensions/disable`
-* POST `multiplug/extensions/load`
-* POST `multiplug/extensions/unload`
-* POST `multiplug/extensions/remove`
+* `POST` `multiplug/extensions/enable`
+* `POST` `multiplug/extensions/disable`
+* `POST` `multiplug/extensions/load`
+* `POST` `multiplug/extensions/unload`
+* `POST` `multiplug/extensions/remove`
 
 ### HTTPEndpoints
 * GET `multiplug/httpendpoints/apps`
