@@ -37,4 +37,24 @@ Disables an Extension
 * `400` `Bad Request`
 ### User Permissions Required
 * `Extensions: Enable or Disable`
-***
+
+## Extensions Load
+### Description
+Loads an Extension
+### URL
+`POST` `multiplug/extensions/load`
+### Data
+`String` `extension`
+### JSON Response Example
+```
+[
+ "code": 200,
+ "message: "OK"
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request`
+### User Permissions Required
+* `Extensions: Load or Unload`
+
