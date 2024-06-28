@@ -64,12 +64,12 @@ Loads an Extension
 ### JSON Response Example
 ```
 {
-    "assemblyName": "MultiPlug.Ext.Network.HTTP",
-    "assemblyVersion": "1.0.10.0",
-    "friendlyName": "Network HTTP",
+    "assemblyName": "MultiPlug.Ext.MPLib",
+    "assemblyVersion": "1.0.9.0",
+    "friendlyName": "MPLib",
     "enabled": true,
     "loaded": true,
-    "status": "Loaded"
+    "status": "Started"
 }
 ```
 ### HTTP Response Codes
@@ -88,8 +88,8 @@ Unloads an Extension
 ### JSON Response Example
 ```
 {
-    "assemblyName": "MultiPlug.Ext.Network.HTTP",
-    "assemblyVersion": "1.0.10.0",
+    "assemblyName": "MultiPlug.Ext.MPLib",
+    "assemblyVersion": "1.0.9.0",
     "friendlyName": "",
     "enabled": true,
     "loaded": false,
