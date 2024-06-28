@@ -16,7 +16,7 @@ Enables an Extension
 * `200` `OK`
 * `400` `Bad Request`
 ### User Permissions
-* Enable or Disable Extensions
+* `Extensions: Enable or Disable`
 
 ## Extensions Disable
 ### Description
@@ -36,5 +36,5 @@ Disables an Extension
 * `200` `OK`
 * `400` `Bad Request`
 ### User Permissions
-* Enable or Disable Extensions
+* `Extensions: Enable or Disable`
 ***
