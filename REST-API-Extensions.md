@@ -57,11 +57,11 @@ Loads an Extension
 ```
 {
     "assemblyName": "MultiPlug.Ext.Network.HTTP",
+    "assemblyVersion": "1.0.10.0",
     "friendlyName": "Network HTTP",
     "enabled": true,
     "loaded": true,
-    "status": "Loaded",
-    "assemblyVersion": null
+    "status": "Loaded"
 }
 ```
 ### HTTP Response Codes
@@ -81,11 +81,11 @@ Unloads an Extension
 ```
 {
     "assemblyName": "MultiPlug.Ext.Network.HTTP",
+    "assemblyVersion": "1.0.10.0",
     "friendlyName": "",
     "enabled": true,
     "loaded": false,
-    "status": "Unloaded",
-    "assemblyVersion": "1.0.10.0"
+    "status": "Unloaded"
 }
 ```
 ### HTTP Response Codes
@@ -105,11 +105,11 @@ Removes (Deletes) an Extension on next system restart
 ```
 {
     "assemblyName": "MultiPlug.Ext.Network.HTTP",
+    "assemblyVersion": "1.0.10.0",
     "friendlyName": "",
     "enabled": true,
     "loaded": false,
-    "status": "Unloaded",
-    "assemblyVersion": "1.0.10.0"
+    "status": "Unloaded"
 }
 ```
 ### HTTP Response Codes
