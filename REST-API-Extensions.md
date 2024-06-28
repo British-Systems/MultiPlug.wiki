@@ -1,4 +1,5 @@
 [<<- Back to REST API Home](REST-API)
+## Index
 * [Enable](#extensions-enable)
 * [Disable](#extensions-disable)
 * [Load](#extensions-load)
