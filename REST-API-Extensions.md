@@ -1,4 +1,6 @@
 ## Extensions Enable
+### Description
+Enables an Extension
 ### URL
 `POST` `multiplug/extensions/enable`
 ### Data
@@ -17,6 +19,8 @@
 * Enable or Disable Extensions
 
 ## Extensions Disable
+### Description
+Disables an Extension
 ### URL
 `POST` `multiplug/extensions/disable`
 ### Data
