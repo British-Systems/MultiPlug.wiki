@@ -31,9 +31,6 @@ Permissions are User level
 * GET `multiplug/diagnostics/logs/extensions/{extension}/view/{file}`
 * GET `multiplug/diagnostics/logs/extensions/{extension}/list`
 
-### configuration
-* GET POST `multiplug/configuration/localisation`
-
 ### Users
 * GET `multiplug/users`
 * GET `multiplug/users/domains`
