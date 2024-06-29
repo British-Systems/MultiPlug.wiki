@@ -5,6 +5,13 @@ Generally the REST API is called via a User Action but can also be called from a
 Permissions are User level
 
 ## REST URLs
+
+### Environment
+* GET `multiplug/environment`
+
+### Configuration
+* GET `multiplug/configuration`
+
 ### [Extensions](REST-API-Extensions)
 * `POST` `multiplug/extensions/enable`
 * `POST` `multiplug/extensions/disable`
@@ -68,9 +75,6 @@ Permissions are User level
 
 ### Side Load
 * POST `multiplug/sideload`
-
-### Environment
-* GET `multiplug/environment`
 
 ### Setup
 * GET POST `multiplug/setup`
