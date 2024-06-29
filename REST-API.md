@@ -9,8 +9,10 @@ Permissions are User level
 ### Environment
 * GET `multiplug/environment`
 
-### Configuration
-* GET `multiplug/configuration`
+### [Configuration](REST-API-Configuration)
+* `GET` `multiplug/configuration`
+* `GET` `multiplug/configuration/localisation`
+* `POST` `multiplug/configuration/localisation`
 
 ### [Extensions](REST-API-Extensions)
 * `POST` `multiplug/extensions/enable`
