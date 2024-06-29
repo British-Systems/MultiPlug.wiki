@@ -44,7 +44,7 @@ The MultiPlug Configuration
 ### HTTP Response Codes
 * `200` `OK`
 ### User Permissions Required
-* `MultiPlug: Configuration`
+* `Configuration`
 
 ## Localisation
 ### Description
@@ -61,7 +61,7 @@ Returns the MultiPlug localisation configuration
 ### HTTP Response Codes
 * `200` `OK`
 ### User Permissions Required
-* `MultiPlug: Configuration`
+* `Localisation`
 
 ## Set Localisation
 ### Description
@@ -82,4 +82,4 @@ Sets the MultiPlug localisation configuration
 * `200` `OK`
 * `400` `Bad Request`
 ### User Permissions Required
-* `MultiPlug: Configuration`
+* `Localisation`
