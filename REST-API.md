@@ -11,8 +11,7 @@ Permissions are User level
 
 ### [Configuration](REST-API-Configuration)
 * `GET` `multiplug/configuration`
-* `GET` `multiplug/configuration/localisation`
-* `POST` `multiplug/configuration/localisation`
+* `GET` `POST` `multiplug/configuration/localisation`
 
 ### [Extensions](REST-API-Extensions)
 * `POST` `multiplug/extensions/enable`
