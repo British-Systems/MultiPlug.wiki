@@ -7,7 +7,7 @@
 ### Description
 The MultiPlug Configuration
 ### URL
-`POST` `multiplug/configuration`
+`GET` `multiplug/configuration`
 ### JSON Response Example
 ```
 {
@@ -50,7 +50,7 @@ The MultiPlug Configuration
 ### Description
 Returns the MultiPlug localisation configuration
 ### URL
-`POST` `multiplug/configuration/localisation`
+`GET` `multiplug/configuration/localisation`
 ### JSON Response Example
 ```
 {
