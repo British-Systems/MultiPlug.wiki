@@ -44,7 +44,7 @@ The MultiPlug Configuration
 * `200` `OK`
 * `400` `Bad Request`
 ### User Permissions Required
-* `Extensions: Enable or Disable`
+* `MultiPlug: Configuration`
 
 ## Localisation
 ### Description
@@ -62,4 +62,4 @@ Returns the MultiPlug localisation configuration
 * `200` `OK`
 * `400` `Bad Request`
 ### User Permissions Required
-* `Extensions: Enable or Disable`
+* `MultiPlug: Configuration`
