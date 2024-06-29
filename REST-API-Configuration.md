@@ -1,0 +1,65 @@
+[<<- Back to REST API Home](REST-API)
+## Index
+* [Configuration](#configuration)
+* [Localisation](#localisation)
+
+## Configuration
+### Description
+The MultiPlug Configuration
+### URL
+`POST` `multiplug/configuration`
+### JSON Response Example
+```
+{
+  "logging": 0,
+  "hostBindings": [
+    "http://localhost",
+    "http://multiplug.local"
+  ],
+  "hostIpsAtRuntime": [
+    "192.168.1.2",
+    "192.168.190.1",
+    "192.168.230.1"
+  ],
+  "hostByIP": true,
+  "hostByIPPort": 80,
+  "hostByIpSecure": false,
+  "dashboardDefault": "App Name",
+  "inEvaluation": false,
+  "license": {
+    "licensee": "Joe Bloggs",
+    "serialNumber": "AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE",
+    "expiry": "None",
+    "version": "2.*.*"
+  },
+  "assetsCacheDefault": "01:00:00",
+  "theme": "",
+  "localisation": {
+    "country": "GB",
+    "language": "EN"
+  }
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request`
+### User Permissions Required
+* `Extensions: Enable or Disable`
+
+## Localisation
+### Description
+Returns the MultiPlug localisation configuration
+### URL
+`POST` `multiplug/configuration/localisation`
+### JSON Response Example
+```
+{
+  "country": "GB",
+  "language": "EN"
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request`
+### User Permissions Required
+* `Extensions: Enable or Disable`
