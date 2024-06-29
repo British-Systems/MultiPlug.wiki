@@ -18,7 +18,7 @@ Permissions are User level
 
 ## REST URLs
 
-### Environment
+### [Environment](REST-API-Environment)
 * `GET` `multiplug/environment`
 
 ### [Configuration](REST-API-Configuration)
