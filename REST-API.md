@@ -3,11 +3,23 @@ Generally the REST API is called via a User Action but can also be called from a
 
 ## Permissions
 Permissions are User level
+* `Unrestricted`
+* `List: Apps`
+* `List: Settings Apps`
+* `List: Events`
+* `Configuration`
+* `Localisation`
+* `Sideload Software Updates`
+* `System Status`
+* `Update MultiPlug Core Software`
+* `Extensions: Enable or Disable`
+* `Extensions: Load or UnLoad`
+* `Extensions: Remove`
 
 ## REST URLs
 
 ### Environment
-* GET `multiplug/environment`
+* `GET` `multiplug/environment`
 
 ### [Configuration](REST-API-Configuration)
 * `GET` `multiplug/configuration`
