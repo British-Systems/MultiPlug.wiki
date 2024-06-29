@@ -2,6 +2,7 @@
 ## Index
 * [Configuration](#configuration)
 * [Localisation](#localisation)
+* [Localisation](#set-localisation)
 
 ## Configuration
 ### Description
@@ -59,5 +60,26 @@ Returns the MultiPlug localisation configuration
 ```
 ### HTTP Response Codes
 * `200` `OK`
+### User Permissions Required
+* `MultiPlug: Configuration`
+
+## Set Localisation
+### Description
+Sets the MultiPlug localisation configuration
+### URL
+`POST` `multiplug/configuration/localisation`
+### Data
+* `String` `country`
+* `String` `language`
+### JSON Response Example
+```
+{
+  "country": "GB",
+  "language": "EN"
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request`
 ### User Permissions Required
 * `MultiPlug: Configuration`
