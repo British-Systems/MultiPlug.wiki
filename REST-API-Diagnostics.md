@@ -62,6 +62,7 @@ List the Extension defined log names
 ```
 ### HTTP Response Codes
 * `200` `OK`
+* `400` `Bad Request`
 ### User Permissions Required
 * `Diagnostics`
 
@@ -88,5 +89,6 @@ Returns the contents of the Extension defined log
 ```
 ### HTTP Response Codes
 * `200` `OK`
+* `400` `Bad Request`
 ### User Permissions Required
 * `Diagnostics`
