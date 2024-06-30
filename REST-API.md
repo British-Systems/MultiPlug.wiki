@@ -93,13 +93,13 @@ Permissions are User level
 * GET POST `multiplug/setup`
 * POST `multiplug/setup/license`
 
-### Permissions
+### Extension Permissions
 * GET `multiplug/permissions`
 * POST `multiplug/permissions/add`
 * POST `multiplug/permissions/remove`
 
 ### Housekeeping
-* GET `multiplug/housekeeping/files/extensions/{extension}/view/{file}`
-* POST `multiplug/housekeeping/files/extensions/{extension}/delete/{file}`
-* GET `multiplug/housekeeping/files/system/view/{file}`
-* POST `multiplug/housekeeping/files/system/delete/{file}`
+* `GET` `multiplug/housekeeping/files/extensions/{extension}/view/{file}`
+* `POST` `multiplug/housekeeping/files/extensions/{extension}/delete/{file}`
+* `GET` `multiplug/housekeeping/files/system/view/{file}`
+* `POST` `multiplug/housekeeping/files/system/delete/{file}`
