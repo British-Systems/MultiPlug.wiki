@@ -46,7 +46,7 @@ Returns the contents of the Multiplug Extension System Log
 
 ## Diagnostics Extension List Logs
 ### Description
-Returns the contents of the Multiplug Extension System Log
+List the Extension defined log names
 ### URL
 `GET` `multiplug/diagnostics/logs/extensions/{extension-name}/list`
 ### Data
