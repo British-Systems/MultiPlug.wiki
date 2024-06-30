@@ -1,6 +1,7 @@
 [<<- Back to REST API Home](REST-API)
 ## Index
-* [View](#diagnostics-system-view)
+* [View System](#diagnostics-system-view)
+* [View extension System](#diagnostics-extension-system-view)
 
 ## Diagnostics System View
 ### Description
@@ -17,6 +18,22 @@ Returns the contents of the Multiplug System Log
   "30/06/2024 13:53:50 444 INFO Preflight MultiPlug.Shared.dll Version: 1.0.7.0",
   "30/06/2024 13:53:50 440 INFO Preflight MultiPlug.Core.Domain.dll Version: 1.0.7.0",
   "30/06/2024 13:53:50 407 INFO Preflight MultiPlug.Defaults.dll Version: 1.0.8.0"
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Diagnostics`
+
+## Diagnostics Extension System View
+### Description
+Returns the contents of the Multiplug Extension System Log
+### URL
+`GET` `multiplug/diagnostics/logs/system/extensions/{extension-name}/view`
+### JSON Response Example
+```
+[
+  "12/06/2024 01:10:45 0 ? ? Extension.Domain.MultiPlug.Ext.Hermes.EN.def"
 ]
 ```
 ### HTTP Response Codes
