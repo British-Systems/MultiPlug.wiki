@@ -1,11 +1,6 @@
 [<<- Back to REST API Home](REST-API)
 ## Index
-* [List](#diagnostics-system-view)
-* [Enable](#extensions-enable)
-* [Disable](#extensions-disable)
-* [Load](#extensions-load)
-* [Unload](#extensions-unload)
-* [Remove](#extensions-remove)
+* [View](#diagnostics-system-view)
 
 ## Diagnostics System View
 ### Description
