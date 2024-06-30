@@ -4,7 +4,7 @@
 
 ## Housekeeping System List
 ### Description
-List the System file names
+List the System file names. Orphan files are ones that aren't being used.
 ### URL
 `GET` `/multiplug/housekeeping/files/system/list`
 ### JSON Response Example
