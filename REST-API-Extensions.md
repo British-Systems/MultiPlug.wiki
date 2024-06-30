@@ -9,7 +9,7 @@
 
 ## Extensions List
 ### Description
-Gets a List of the Extensions and their Events
+Gets a List of the Extensions and their Events and Endpoints
 ### URL
 `GET` `multiplug/extensions`
 ### JSON Response Example
