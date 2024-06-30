@@ -2,6 +2,7 @@
 ## Index
 * [View System Log](#diagnostics-system-view)
 * [View Extension System Log](#diagnostics-extension-system-view)
+* [List Extension Logs](#Diagnostics-extension-list-logs)
 
 ## Diagnostics System View
 ### Description
@@ -36,6 +37,26 @@ Returns the contents of the Multiplug Extension System Log
 ```
 [
   "12/06/2024 01:10:45 0 ? ? Extension.Domain.MultiPlug.Ext.Hermes.EN.def"
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Diagnostics`
+
+## Diagnostics Extension List Logs
+### Description
+Returns the contents of the Multiplug Extension System Log
+### URL
+`GET` `multiplug/diagnostics/logs/extensions/{extension-name}/list`
+### Data
+`{extension-name}` Replace for the Extension Assembly Name
+### JSON Response Example
+```
+[
+  "Extension.Domain.MultiPlug.Ext.Hermes.log",
+  "Global.log",
+  "lan1.log"
 ]
 ```
 ### HTTP Response Codes
