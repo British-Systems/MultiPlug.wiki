@@ -30,6 +30,8 @@ Returns the contents of the Multiplug System Log
 Returns the contents of the Multiplug Extension System Log
 ### URL
 `GET` `multiplug/diagnostics/logs/system/extensions/{extension-name}/view`
+### Data
+`{extension-name}` Replace for the Extension Assembly Name
 ### JSON Response Example
 ```
 [
