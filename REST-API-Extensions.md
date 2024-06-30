@@ -46,7 +46,7 @@ Gets a List of the Extensions and their Events
 ### HTTP Response Codes
 * `200` `OK`
 ### User Permissions Required
-* `Extensions: Enable or Disable`
+* `Extensions: List and Events`
 
 ## Extensions Enable
 ### Description
