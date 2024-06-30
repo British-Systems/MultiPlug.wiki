@@ -74,7 +74,7 @@ Returns the contents of the Extension defined log
 ### Data
 * `{extension-name}` Replace for the Extension Assembly Name
 * `{file-name}` Replace for the Extension Assembly Name
-* `{index-of-listed-log}` Replace for a index value eg 0,1 or 2.., of the listed log files (See [Above](#Diagnostics-extension-list-logs))
+* `{index-of-listed-log}` Replace for a index value eg 0,1 or 2.., of the listed log files ([See Above](#Diagnostics-extension-list-logs))
 ### JSON Response Example
 ```
 [
