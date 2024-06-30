@@ -15,6 +15,9 @@ Permissions are User level
 * `Extensions: Enable or Disable`
 * `Extensions: Load or UnLoad`
 * `Extensions: Remove`
+* `Diagnostics`
+* `Housekeeping: List or View Files`
+* `Housekeeping: Delete Files`
 
 ## REST URLs
 
