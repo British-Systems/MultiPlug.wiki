@@ -1,9 +1,30 @@
 [<<- Back to REST API Home](REST-API)
 ## Index
+* [List System Logs](#diagnostics-system-list)
 * [View System Log](#diagnostics-system-view)
 * [View Extension System Log](#diagnostics-extension-system-view)
 * [List Extension Logs](#diagnostics-extension-list-logs)
 * [View Extension Log](#diagnostics-extension-view-log)
+
+## Diagnostics System View
+### Description
+List the System logs names
+### URL
+`GET` `/multiplug/diagnostics/logs/system/list`
+### JSON Response Example
+```
+[
+  "MultiPlug.Core-27062024.log",
+  "MultiPlug.Core-28062024.log",
+  "MultiPlug.Core-29062024.log",
+  "MultiPlug.Core-30062024.log",
+  "MultiPlug.Core.EN.def"
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Diagnostics`
 
 ## Diagnostics System View
 ### Description
