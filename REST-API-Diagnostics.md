@@ -6,7 +6,7 @@
 * [List Extension Logs](#diagnostics-extension-list-logs)
 * [View Extension Log](#diagnostics-extension-view-log)
 
-## Diagnostics System View
+## Diagnostics System List
 ### Description
 List the System logs names
 ### URL
