@@ -74,4 +74,4 @@ Deletes the file
 * `200` `OK`
 * `400` `BadRequest`
 ### User Permissions Required
-* `Housekeeping: List or View Files`
+* `Housekeeping: Delete Files`
