@@ -40,8 +40,18 @@ Gets a List of the Extensions and their Events
         ]
       }
     ],
-    "httpEndpoints": [ { } ]
-  },
+    "httpEndpoints": [
+      {
+        "guid": null,
+        "isPartial": true,
+        "isHidden": false,
+        "name": "If This Then That",
+        "type": 2,
+        "href": "/extensions/multiplug.ext.ifttt/"
+      }
+    ]
+  }
+]
 ```
 ### HTTP Response Codes
 * `200` `OK`
