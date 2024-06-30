@@ -103,6 +103,7 @@ Permissions are User level
 * `GET` `multiplug/housekeeping/files/system/list`
 * `GET` `multiplug/housekeeping/files/system/view/{file}`
 * `POST` `multiplug/housekeeping/files/system/delete/{file}`
+* `GET` `multiplug/housekeeping/files/extensions/{extension}/list`
 * `GET` `multiplug/housekeeping/files/extensions/{extension}/view/{file}`
 * `POST` `multiplug/housekeeping/files/extensions/{extension}/delete/{file}`
 
