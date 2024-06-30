@@ -41,6 +41,7 @@ Permissions are User level
 * `GET` `multiplug/httpendpoints/settings`
 
 ### [Diagnostics](REST-API-Diagnostics)
+* `GET` `multiplug/diagnostics/logs/system/list`
 * `GET` `multiplug/diagnostics/logs/system/view`
 * `GET` `multiplug/diagnostics/logs/system/extensions/{extension}/view`
 * `GET` `multiplug/diagnostics/logs/extensions/{extension}/list`
@@ -99,7 +100,9 @@ Permissions are User level
 * POST `multiplug/permissions/remove`
 
 ### Housekeeping
-* `GET` `multiplug/housekeeping/files/extensions/{extension}/view/{file}`
-* `POST` `multiplug/housekeeping/files/extensions/{extension}/delete/{file}`
+* `GET` `multiplug/housekeeping/files/system/list
 * `GET` `multiplug/housekeeping/files/system/view/{file}`
 * `POST` `multiplug/housekeeping/files/system/delete/{file}`
+* `GET` `multiplug/housekeeping/files/extensions/{extension}/view/{file}`
+* `POST` `multiplug/housekeeping/files/extensions/{extension}/delete/{file}`
+
