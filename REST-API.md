@@ -6,12 +6,12 @@ Permissions are User level
 * `Unrestricted`
 * `List: Apps`
 * `List: Settings Apps`
-* `List: Events`
 * `Configuration`
 * `Localisation`
 * `Sideload Software Updates`
 * `System Status`
 * `Update MultiPlug Core Software`
+* `Extensions: List and Events`
 * `Extensions: Enable or Disable`
 * `Extensions: Load or UnLoad`
 * `Extensions: Remove`
