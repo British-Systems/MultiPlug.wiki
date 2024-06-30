@@ -32,35 +32,31 @@ List the System file names. Orphan files are ones that aren't being used.
 ### HTTP Response Codes
 * `200` `OK`
 ### User Permissions Required
-* `Diagnostics`
+* `Housekeeping: List or View Files`
 
 ## Housekeeping System View
 ### Description
-ddfg
+Returns the contents of a file
 ### URL
-`GET` `multiplug/housekeeping/files/system/view/{file}`
+`GET` `multiplug/housekeeping/files/system/view/{file-name}`
+### Data
+`{file-name}` Replace for the file name
 ### JSON Response Example
 ```
 [
-  {
-    "fullName": "MultiPlug.Core-27062024.log",
-    "orphan": true
-  },
-  {
-    "fullName": "MultiPlug.Core-28062024.log",
-    "orphan": true
-  },
-  {
-    "fullName": "MultiPlug.Core-29062024.log",
-    "orphan": true
-  },
-  {
-    "fullName": "MultiPlug.Core.EN.def",
-    "orphan": true
-  }
+  "400\t27062024152754",
+  "429\t27062024152754\t1.0.6.0",
+  "442\t27062024152754\t1.0.0.0",
+  "403\t27062024152754\t1.0.71.0",
+  "405\t27062024152754\t2.2.81.0",
+  "444\t27062024152754\t1.0.7.0",
+  "440\t27062024152754\t1.0.7.0",
+  "407\t27062024152754\t1.0.8.0",
+  "409\t27062024152754\t1.0.7.0",
+  "415\t27062024152754\t1.0.5.0"
 ]
 ```
 ### HTTP Response Codes
 * `200` `OK`
 ### User Permissions Required
-* `Diagnostics`
+* `Housekeeping: List or View Files`
