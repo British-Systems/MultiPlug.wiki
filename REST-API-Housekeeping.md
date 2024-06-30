@@ -2,6 +2,7 @@
 ## Index
 * [List System files](#housekeeping-system-list)
 * [View System file](#housekeeping-system-view)
+* [Delete System file](#housekeeping-system-delete)
 
 ## Housekeeping System List
 ### Description
@@ -58,5 +59,19 @@ Returns the contents of a file
 ```
 ### HTTP Response Codes
 * `200` `OK`
+### User Permissions Required
+* `Housekeeping: List or View Files`
+
+## Housekeeping System Delete
+### Description
+Deletes the file
+### URL
+`GET` `multiplug/housekeeping/files/system/view/{file-name}`
+### Data
+`{file-name}` Replace for the file name
+
+### HTTP Response Codes
+* `200` `OK`
+* `400` `BadRequest`
 ### User Permissions Required
 * `Housekeeping: List or View Files`
