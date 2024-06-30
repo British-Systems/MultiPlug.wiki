@@ -1,7 +1,7 @@
 [<<- Back to REST API Home](REST-API)
 ## Index
-* [View System](#diagnostics-system-view)
-* [View extension System](#diagnostics-extension-system-view)
+* [View System Log](#diagnostics-system-view)
+* [View Extension System Log](#diagnostics-extension-system-view)
 
 ## Diagnostics System View
 ### Description
