@@ -2,7 +2,8 @@
 ## Index
 * [View System Log](#diagnostics-system-view)
 * [View Extension System Log](#diagnostics-extension-system-view)
-* [List Extension Logs](#Diagnostics-extension-list-logs)
+* [List Extension Logs](#diagnostics-extension-list-logs)
+* [View Extension Log](#diagnostics-extension-view-log)
 
 ## Diagnostics System View
 ### Description
@@ -57,6 +58,32 @@ List the Extension defined log names
   "Extension.Domain.MultiPlug.Ext.Hermes.log",
   "Global.log",
   "lan1.log"
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Diagnostics`
+
+## Diagnostics Extension View Log
+### Description
+Returns the contents of the Extension defined log
+### URL
+* `GET` `multiplug/diagnostics/logs/extensions/{extension-name}/view/{file-name}`
+* `GET` `multiplug/diagnostics/logs/extensions/{extension-name}/view/{index-of-listed-log}`
+### Data
+* `{extension-name}` Replace for the Extension Assembly Name
+* `{file-name}` Replace for the Extension Assembly Name
+* `{index-of-listed-log}` Replace for a index value eg 0,1 or 2.., of the listed log files (See [Above](#Diagnostics-extension-list-logs))
+### JSON Response Example
+```
+[
+  "17/10/2021 11:32:18 0 ? ? MultiPlug.Ext.Hermes.EN.def",
+  "11/06/2024 18:14:17 32 INFO XMLDeserialiser XML Deserialiser Disconnected",
+  "11/06/2024 18:15:17 31 INFO XMLDeserialiser XML Deserialiser Connected",
+  "12/06/2024 00:28:25 117 INFO Supervisory Status Alarm",
+  "12/06/2024 00:29:36 115 INFO Supervisory Status Good",
+  "12/06/2024 00:32:47 117 INFO Supervisory Status Alarm",
 ]
 ```
 ### HTTP Response Codes
