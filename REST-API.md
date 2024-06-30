@@ -38,10 +38,10 @@ Permissions are User level
 * `GET` `multiplug/httpendpoints/settings`
 
 ### [Diagnostics](REST-API-Diagnostics)
-* GET `multiplug/diagnostics/logs/system/view`
-* GET `multiplug/diagnostics/logs/system/extensions/{extension}/view`
-* GET `multiplug/diagnostics/logs/extensions/{extension}/list`
-* GET `multiplug/diagnostics/logs/extensions/{extension}/view/{file}`
+* `GET` `multiplug/diagnostics/logs/system/view`
+* `GET` `multiplug/diagnostics/logs/system/extensions/{extension}/view`
+* `GET` `multiplug/diagnostics/logs/extensions/{extension}/list`
+* `GET` `multiplug/diagnostics/logs/extensions/{extension}/view/{file}`
 
 ### Users
 * GET `multiplug/users`
