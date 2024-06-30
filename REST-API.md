@@ -99,7 +99,7 @@ Permissions are User level
 * POST `multiplug/permissions/add`
 * POST `multiplug/permissions/remove`
 
-### Housekeeping
+### [Housekeeping](REST-API-Housekeeping)
 * `GET` `multiplug/housekeeping/files/system/list`
 * `GET` `multiplug/housekeeping/files/system/view/{file}`
 * `POST` `multiplug/housekeeping/files/system/delete/{file}`
