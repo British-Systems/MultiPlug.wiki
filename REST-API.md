@@ -26,6 +26,7 @@ Permissions are User level
 * `GET` `POST` `multiplug/configuration/localisation`
 
 ### [Extensions](REST-API-Extensions)
+* `Get` `multiplug/extensions`
 * `POST` `multiplug/extensions/enable`
 * `POST` `multiplug/extensions/disable`
 * `POST` `multiplug/extensions/load`
