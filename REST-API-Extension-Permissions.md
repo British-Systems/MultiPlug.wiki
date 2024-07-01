@@ -1,0 +1,70 @@
+[<<- Back to REST API Home](REST-API)
+## Index
+* [List Extension Permissions](#extension-permissions-list)
+* [Add Extension Permissions](#extension-permissions-add)
+* [Remove Extension Permissions](#extension-permissions-remove)
+
+## Extension Permissions List
+### Description
+List the Permissions and the Extensions assigned to them
+### URL
+`GET` `multiplug/permissions`
+### JSON Response Example
+```
+[
+  {
+    "permission": "Shutdown",
+    "extensions": [
+      {
+        "assembly": "MultiPlug.Ext.Recipe.File",
+        "version": ""
+      }
+    ],
+    "users": []
+  },
+  {
+    "permission": "Restart",
+    "extensions": [
+      {
+        "assembly": "MultiPlug.Ext.Recipe.File",
+        "version": ""
+      }
+    ],
+    "users": []
+  },
+  {
+    "permission": "InstallExtensions",
+    "extensions": [
+      {
+        "assembly": "MultiPlug.Ext.Recipe.File",
+        "version": ""
+      }
+    ],
+    "users": []
+  },
+  {
+    "permission": "SaveRecipes",
+    "extensions": [
+      {
+        "assembly": "MultiPlug.Ext.Recipe.File",
+        "version": ""
+      }
+    ],
+    "users": []
+  },
+  {
+    "permission": "LoadRecipes",
+    "extensions": [
+      {
+        "assembly": "MultiPlug.Ext.Recipe.File",
+        "version": ""
+      }
+    ],
+    "users": []
+  }
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Extension Permissions: List`
