@@ -69,7 +69,7 @@ Returns the contents of a file
 ### Description
 Deletes the file
 ### URL
-`GET` `multiplug/housekeeping/files/system/view/{file-name}`
+`POST` `multiplug/housekeeping/files/system/view/{file-name}`
 ### Data
 `{file-name}` Replace for the file name
 
@@ -146,7 +146,7 @@ Returns the contents of a file
 ### Description
 Deletes the file
 ### URL
-`GET` `multiplug/housekeeping/files/extensions/{extension-name}/delete/{file-name}`
+`POST` `multiplug/housekeeping/files/extensions/{extension-name}/delete/{file-name}`
 ### Data
 * `{extension-name}` Replace for the Extension Assembly name
 * `{file-name}` Replace for the file name
