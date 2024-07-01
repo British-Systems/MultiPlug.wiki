@@ -106,7 +106,7 @@ Deletes a User
 
 ## Users Edit Another User
 ### Description
-Edits another User, not the current
+Edits another User, not the Current. For Super Users and Administrators
 ### URL
 `POST` `multiplug/users/edit`
 ### Data
