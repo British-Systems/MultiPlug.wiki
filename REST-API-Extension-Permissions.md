@@ -141,7 +141,7 @@ Adds a Extension to a Permission
 
 ## Extension Permissions Remove
 ### Description
-Adds a Extension to a Permission
+Removes a Extension to a Permission
 ### URL
 `POST` `multiplug/permissions/remove`
 ### Data
