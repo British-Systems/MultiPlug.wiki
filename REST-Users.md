@@ -11,7 +11,7 @@
 ### Description
 List the Users
 ### URL
-`GET` `multiplug/users`
+`GET` `multiplug/users/list`
 ### JSON Response Example
 ```
 [
