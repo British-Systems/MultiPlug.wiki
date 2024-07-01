@@ -57,6 +57,7 @@ Permissions are User level
 * GET `multiplug/users/domains`
 * POST `multiplug/users/add`
 * POST `multiplug/users/edit`
+* POST `multiplug/users/edit/user`
 * POST `multiplug/users/delete`
 
 ### Users Access Control List
