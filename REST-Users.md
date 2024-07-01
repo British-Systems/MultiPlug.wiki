@@ -88,7 +88,7 @@ Adds a New User
 ### Description
 Deletes a User
 ### URL
-`POST` `multiplug/users/add`
+`POST` `multiplug/users/delete`
 ### Data
 * `String` `username`
 ### JSON Response Example
