@@ -45,9 +45,9 @@ Adds a New User
 ### URL
 `POST` `multiplug/users/add`
 ### Data
-`String` `username`
-`String` `password`
-`String` `domain`
+* `String` `username`
+* `String` `password`
+* `String` `domain`
 ### JSON Response Example
 ```
 [
