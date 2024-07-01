@@ -111,3 +111,29 @@ List the Extension file names. Orphan files are ones that aren't being used.
 * `200` `OK`
 ### User Permissions Required
 * `Housekeeping: List or View Files`
+
+## Housekeeping Extension View
+### Description
+Returns the contents of a file
+### URL
+`GET` `/multiplug/housekeeping/files/extensions/{extension-name}/view/{file-name}`
+### Data
+`{file-name}` Replace for the file name
+### JSON Response Example
+```
+[
+  "0\t17102021113218\tMultiPlug.Ext.Hermes.EN.def",
+  "23,28062021142102",
+  "23,28062021143930",
+  "23,28062021152938",
+  "23,28062021153316",
+  "23,28062021154125",
+  "23,28062021161923",
+  "23\t25042022205439",
+  "23\t25042022205710"
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Housekeeping: List or View Files`
