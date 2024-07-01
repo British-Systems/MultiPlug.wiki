@@ -51,14 +51,14 @@ Edits the Current User
 ### JSON Response Example
 ```
 [
-  "local\\david",
-  "superuser\\admin"
+TODO
 ]
 ```
 ### HTTP Response Codes
 * `200` `OK`
+* `400` `BadRequest`
 ### User Permissions Required
-* `Users: Add, Edit or Delete All Users`
+* `Users: Edit Current User`
 
 ## Users Add
 ### Description
@@ -78,5 +78,47 @@ Adds a New User
 ```
 ### HTTP Response Codes
 * `200` `OK`
+### User Permissions Required
+* `Users: Add, Edit or Delete All Users`
+
+## Users Delete
+### Description
+Deletes a User
+### URL
+`POST` `multiplug/users/add`
+### Data
+* `String` `username`
+### JSON Response Example
+```
+[
+  "local\\david",
+  "superuser\\admin"
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `BadRequest`
+### User Permissions Required
+* `Users: Add, Edit or Delete All Users`
+
+## Users Edit User
+### Description
+Edits another User, not the current
+### URL
+`POST` `multiplug/users/edit`
+### Data
+* `String` `username`
+* `String` `passwordcurrent`
+* `String` `passwordnew`
+* `String` `usernamenew` Optional
+### JSON Response Example
+```
+[
+ TODO
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `BadRequest`
 ### User Permissions Required
 * `Users: Add, Edit or Delete All Users`
