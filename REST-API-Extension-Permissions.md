@@ -67,4 +67,4 @@ List the Permissions and the Extensions assigned to them
 ### HTTP Response Codes
 * `200` `OK`
 ### User Permissions Required
-* `Extension Permissions: List`
+* `Extensions: List Permissions`
