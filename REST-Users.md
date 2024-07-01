@@ -39,6 +39,27 @@ List the User Domains
 ### User Permissions Required
 * `Users: List Domains`
 
+## Users Edit
+### Description
+Edits the Current User
+### URL
+`POST` `multiplug/users/edit`
+### Data
+* `String` `passwordcurrent`
+* `String` `passwordnew`
+* `String` `usernamenew` Optional
+### JSON Response Example
+```
+[
+  "local\\david",
+  "superuser\\admin"
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Users: Add, Edit or Delete All Users`
+
 ## Users Add
 ### Description
 Adds a New User
