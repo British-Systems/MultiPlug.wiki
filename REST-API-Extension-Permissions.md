@@ -8,7 +8,7 @@
 ### Description
 List the Permissions and the Extensions assigned to them
 ### URL
-`GET` `multiplug/permissions`
+`GET` `multiplug/permissions/list`
 ### JSON Response Example
 ```
 [
