@@ -2,7 +2,10 @@
 ## Index
 * [List Users](#users-list)
 * [List User Domains](#users-domains-list)
+* [Edit Current User](#users-edit)
 * [Add User](#users-add)
+* [Delete User](#users-delete)
+* [Edit Another User](#users-edit-another-user)
 
 ## Users List
 ### Description
@@ -101,7 +104,7 @@ Deletes a User
 ### User Permissions Required
 * `Users: Add, Edit or Delete All Users`
 
-## Users Edit User
+## Users Edit Another User
 ### Description
 Edits another User, not the current
 ### URL
