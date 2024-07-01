@@ -3,6 +3,7 @@
 * [List System files](#housekeeping-system-list)
 * [View System file](#housekeeping-system-view)
 * [Delete System file](#housekeeping-system-delete)
+* [List Extension Files](#housekeeping-extension-list)
 
 ## Housekeeping System List
 ### Description
@@ -75,3 +76,38 @@ Deletes the file
 * `400` `BadRequest`
 ### User Permissions Required
 * `Housekeeping: Delete Files`
+
+## Housekeeping Extension List
+### Description
+List the Extension file names. Orphan files are ones that aren't being used.
+### URL
+`GET` `/multiplug/housekeeping/files/extensions/{extension}/list`
+### JSON Response Example
+```
+[
+  {
+    "fullName": "Extension.Domain.MultiPlug.Ext.Hermes.EN.def",
+    "orphan": true
+  },
+  {
+    "fullName": "Extension.Domain.MultiPlug.Ext.Hermes.log",
+    "orphan": true
+  },
+  {
+    "fullName": "Global.log",
+    "orphan": false
+  },
+  {
+    "fullName": "lan1.log",
+    "orphan": false
+  },
+  {
+    "fullName": "MultiPlug.Ext.Hermes.EN.def",
+    "orphan": true
+  }
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Housekeeping: List or View Files`
