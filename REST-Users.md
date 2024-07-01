@@ -2,6 +2,7 @@
 ## Index
 * [List Users](#users-list)
 * [List User Domains](#users-domains-list)
+* [Add User](#users-add)
 
 ## Users List
 ### Description
@@ -37,3 +38,24 @@ List the User Domains
 * `200` `OK`
 ### User Permissions Required
 * `Users: List Domains`
+
+## Users Add
+### Description
+List the User Domains
+### URL
+`POST` `multiplug/users/add`
+### Data
+`String` `username`
+`String` `password`
+`String` `domain`
+### JSON Response Example
+```
+[
+  "local\\david",
+  "superuser\\admin"
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Users: Add, Edit or Delete All Users`
