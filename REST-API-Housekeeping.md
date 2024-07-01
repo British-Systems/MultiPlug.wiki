@@ -42,9 +42,9 @@ List the System file names. Orphan files are ones that aren't being used.
 ### Description
 Returns the contents of a file
 ### URL
-`GET` `multiplug/housekeeping/files/system/view/{file-name}`
+`GET` `multiplug/housekeeping/files/system/view/{file}`
 ### Data
-`{file-name}` Replace for the file name
+`{file}` Replace for the file name
 ### JSON Response Example
 ```
 [
@@ -69,9 +69,9 @@ Returns the contents of a file
 ### Description
 Deletes the file
 ### URL
-`POST` `multiplug/housekeeping/files/system/view/{file-name}`
+`POST` `multiplug/housekeeping/files/system/view/{file}`
 ### Data
-`{file-name}` Replace for the file name
+`{file}` Replace for the file name
 
 ### HTTP Response Codes
 * `200` `OK`
@@ -119,10 +119,10 @@ List the Extension file names. Orphan files are ones that aren't being used.
 ### Description
 Returns the contents of a file
 ### URL
-`GET` `/multiplug/housekeeping/files/extensions/{extension-name}/view/{file-name}`
+`GET` `/multiplug/housekeeping/files/extensions/{extension}/view/{file}`
 ### Data
-* `{extension-name}` Replace for the Extension Assembly name
-* `{file-name}` Replace for the file name
+* `{extension}` Replace for the Extension Assembly name
+* `{file}` Replace for the file name
 ### JSON Response Example
 ```
 [
@@ -146,10 +146,10 @@ Returns the contents of a file
 ### Description
 Deletes the file
 ### URL
-`POST` `multiplug/housekeeping/files/extensions/{extension-name}/delete/{file-name}`
+`POST` `multiplug/housekeeping/files/extensions/{extension}/delete/{file}`
 ### Data
-* `{extension-name}` Replace for the Extension Assembly name
-* `{file-name}` Replace for the file name
+* `{extension}` Replace for the Extension Assembly name
+* `{file}` Replace for the file name
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `BadRequest`
