@@ -41,7 +41,7 @@ List the User Domains
 
 ## Users Add
 ### Description
-List the User Domains
+Adds a New User
 ### URL
 `POST` `multiplug/users/add`
 ### Data
