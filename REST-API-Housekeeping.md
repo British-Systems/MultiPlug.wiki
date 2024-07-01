@@ -83,8 +83,8 @@ Deletes the file
 ### Description
 List the Extension file names. Orphan files are ones that aren't being used.
 ### URL
-`GET` `/multiplug/housekeeping/files/extensions/{extension-name}/list`
-* `{extension-name}` Replace for the Extension Assembly name
+`GET` `/multiplug/housekeeping/files/extensions/{extension}/list`
+* `{extension}` Replace for the Extension Assembly name
 ### JSON Response Example
 ```
 [
