@@ -15,6 +15,8 @@ Permissions are User level
 * `Extensions: Enable or Disable`
 * `Extensions: Load or UnLoad`
 * `Extensions: Remove`
+* `Extensions: List Permissions`
+* `Extensions: Add or Remove Permissions`
 * `Diagnostics: List or View Logs`
 * `Housekeeping: List or View Files`
 * `Housekeeping: Delete Files`
