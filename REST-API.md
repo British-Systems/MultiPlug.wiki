@@ -21,6 +21,12 @@ Permissions are User level
 * `Users: List Domains`
 * `Users: Edit Current User`
 * `Users: Add, Edit or Delete All Users`
+* `Users: Administrate Groups`
+* `Users: Administrate Page URL Routes`
+* `Users: Administrate REST API`
+* `Users: List Authentication Providers`
+* `Users: Administrate Authentication Providers`
+* `Actions: Deploy`
 * `Diagnostics: List or View Logs`
 * `Housekeeping: List or View Files`
 * `Housekeeping: Delete Files`
