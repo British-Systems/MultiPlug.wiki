@@ -66,9 +66,11 @@ Permissions are User level
 * GET `multiplug/users/acl/groups/list`
 * POST `multiplug/users/acl/groups/add`
 * POST `multiplug/users/acl/groups/remove`
+
 * GET `multiplug/users/acl/routes`
 * POST `multiplug/users/acl/routes/add`
 * POST `multiplug/users/acl/routes/remove`
+
 * GET `multiplug/users/acl/api`
 * POST `multiplug/users/acl/api/add`
 * POST `multiplug/users/acl/api/remove`
