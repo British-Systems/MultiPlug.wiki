@@ -80,6 +80,7 @@ Permissions are User level
 * POST `multiplug/authentication`
 * GET `multiplug/authentication/logout`
 * GET `multiplug/authentication/providers`
+* GET `multiplug/authentication/providers/list`
 * POST `multiplug/authentication/providers/add`
 * POST `multiplug/authentication/providers/delete`
 * POST `multiplug/authentication/providers/enable`
