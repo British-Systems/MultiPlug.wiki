@@ -28,7 +28,7 @@ From Body
 ### Description
 Logs a User out of the system
 ### URL
-`POST` `multiplug/authentication/logout`
+`GET` `multiplug/authentication/logout`
 ### HTTP Response Codes
 * `302` `Redirect`
 ### User Permissions Required
