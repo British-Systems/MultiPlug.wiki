@@ -2,7 +2,7 @@
 ## Index
 * [List Users](#users-list)
 * [List User Domains](#users-domains-list)
-* [Edit Current User](#users-edit)
+* [Edit User](#users-edit)
 * [Add User](#users-add)
 * [Delete User](#users-delete)
 
@@ -43,11 +43,12 @@ List the User Domains
 
 ## Users Edit
 ### Description
-Edits the Current User
+Edits the a User
 ### URL
 `POST` `multiplug/users/edit`
 ### Data
-* `String` `passwordcurrent`
+* `String` `username`
+* `String` `password`
 * `String` `passwordnew`
 * `String` `usernamenew` Optional
 ### JSON Response Example
