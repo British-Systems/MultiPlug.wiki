@@ -108,7 +108,7 @@ TODO
 
 ## Authentication Enable Provider
 ### Description
-Deletes a Authentication Provider
+Enables or disables a Authentication Provider
 ### URL
 `POST` `multiplug/authentication/providers/enable`
 ### Data
