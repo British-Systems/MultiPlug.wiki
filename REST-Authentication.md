@@ -33,3 +33,35 @@ Logs a User out of the system
 * `302` `Redirect`
 ### User Permissions Required
 * None
+
+## Authentication Providers
+### Description
+List of Authentication Providers
+### URL
+`GET` `multiplug/authentication/providers`
+### JSON Response Example
+```
+[
+TODO
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Users: Administrate Authentication Providers`
+
+## Authentication List Providers
+### Description
+List of Authentication Providers
+### URL
+`GET` `multiplug/authentication/providers/list`
+### JSON Response Example
+```
+[
+TODO
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Users: List Authentication Providers`
