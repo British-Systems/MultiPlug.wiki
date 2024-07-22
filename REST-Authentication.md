@@ -156,7 +156,21 @@ Enables or disables a Authentication Provider
 ### JSON Response Example
 ```
 [
-TODO
+  {
+    "assembly": "MultiPlug.Auth.Local",
+    "version": "",
+    "enabled": true
+  },
+  {
+    "assembly": "MultiPlug.Auth.Machine",
+    "version": "",
+    "enabled": true
+  },
+  {
+    "assembly": "MultiPlug.Auth.Bearer",
+    "version": "",
+    "enabled": true
+  }
 ]
 ```
 ### HTTP Response Codes
