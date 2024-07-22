@@ -85,7 +85,7 @@ TODO
 * `200` `OK`
 * `400` `Bad Request`
 ### User Permissions Required
-* `Users: List Authentication Providers`
+* `Users: Administrate Authentication Providers`
 
 ## Authentication Delete Provider
 ### Description
