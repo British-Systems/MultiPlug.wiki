@@ -81,7 +81,7 @@ Permissions are User level
 * POST `multiplug/users/acl/api/remove`
 * GET `multiplug/users/acl/api/list`
 
-### Authentication
+### [Authentication](REST-Authentication)
 * POST `multiplug/authentication`
 * GET `multiplug/authentication/logout`
 * GET `multiplug/authentication/providers`
