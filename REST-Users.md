@@ -62,6 +62,7 @@ TODO
 * `400` `BadRequest`
 ### User Permissions Required
 * `Users: Edit Current User`
+* `Users: Add, Edit or Delete All Users`
 
 ## Users Add
 ### Description
