@@ -26,7 +26,7 @@ From Body
 
 ## Authentication Logout
 ### Description
-Logs a User out of the system
+Logs a User out of the system 
 ### URL
 `GET` `multiplug/authentication/logout`
 ### HTTP Response Codes
