@@ -42,7 +42,21 @@ List of Authentication Providers
 ### JSON Response Example
 ```
 [
-TODO
+  {
+    "assembly": "MultiPlug.Auth.Local",
+    "version": "",
+    "enabled": true
+  },
+  {
+    "assembly": "MultiPlug.Auth.Machine",
+    "version": "",
+    "enabled": true
+  },
+  {
+    "assembly": "MultiPlug.Auth.Bearer",
+    "version": "",
+    "enabled": true
+  }
 ]
 ```
 ### HTTP Response Codes
@@ -58,7 +72,9 @@ List of Authentication Providers
 ### JSON Response Example
 ```
 [
-TODO
+  "MultiPlug.Auth.Local",
+  "MultiPlug.Auth.Machine",
+  "MultiPlug.Auth.Bearer"
 ]
 ```
 ### HTTP Response Codes
@@ -78,7 +94,21 @@ Add a Authentication Provider
 ### JSON Response Example
 ```
 [
-TODO
+  {
+    "assembly": "MultiPlug.Auth.Local",
+    "version": "",
+    "enabled": true
+  },
+  {
+    "assembly": "MultiPlug.Auth.Machine",
+    "version": "",
+    "enabled": true
+  },
+  {
+    "assembly": "MultiPlug.Auth.Bearer",
+    "version": "",
+    "enabled": true
+  }
 ]
 ```
 ### HTTP Response Codes
@@ -97,7 +127,16 @@ Deletes a Authentication Provider
 ### JSON Response Example
 ```
 [
-TODO
+  {
+    "assembly": "MultiPlug.Auth.Local",
+    "version": "",
+    "enabled": true
+  },
+  {
+    "assembly": "MultiPlug.Auth.Machine",
+    "version": "",
+    "enabled": true
+  }
 ]
 ```
 ### HTTP Response Codes
