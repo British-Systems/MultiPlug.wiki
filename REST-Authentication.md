@@ -65,3 +65,63 @@ TODO
 * `200` `OK`
 ### User Permissions Required
 * `Users: List Authentication Providers`
+
+## Authentication Add Provider
+### Description
+Add a Authentication Provider
+### URL
+`POST` `multiplug/authentication/providers/add`
+### Data
+* `String` `assembly`
+* `Bool` `enable` Optional
+* `Bool` `version` Optional
+### JSON Response Example
+```
+[
+TODO
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request`
+### User Permissions Required
+* `Users: List Authentication Providers`
+
+## Authentication Delete Provider
+### Description
+Deletes a Authentication Provider
+### URL
+`POST` `multiplug/authentication/providers/delete`
+### Data
+* `String` `assembly`
+### JSON Response Example
+```
+[
+TODO
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request`
+### User Permissions Required
+* `Users: Administrate Authentication Providers`
+
+## Authentication Enable Provider
+### Description
+Deletes a Authentication Provider
+### URL
+`POST` `multiplug/authentication/providers/enable`
+### Data
+* `String` `assembly`
+* `Bool` `enable`
+### JSON Response Example
+```
+[
+TODO
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `Bad Request`
+### User Permissions Required
+* `Users: Administrate Authentication Providers`
