@@ -1,8 +1,8 @@
 [<<- Back to REST API Home](REST-API)
 ## Index
 * [Authentication](#authentication-authentication)
-* [logout](#authentication-logout)
-* [providers](#authentication-providers)
+* [Logout](#authentication-logout)
+* [Providers](#authentication-providers)
 * [List Providers](#authentication-list-providers)
 * [Add Provider](#authentication-add-provider)
 * [Delete Provider](#authentication-delete-provider)
@@ -19,6 +19,16 @@ From Body
 * `String` `password`
 * `String` `domain`
 * `String` `action` Optional `logout`
+### HTTP Response Codes
+* `302` `Redirect`
+### User Permissions Required
+* None
+
+## Logout
+### Description
+Logs a User out of the system
+### URL
+`POST` `multiplug/authentication/logout`
 ### HTTP Response Codes
 * `302` `Redirect`
 ### User Permissions Required
