@@ -24,7 +24,7 @@ From Body
 ### User Permissions Required
 * None
 
-## Logout
+## Authentication Logout
 ### Description
 Logs a User out of the system
 ### URL
