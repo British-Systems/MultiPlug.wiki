@@ -5,7 +5,6 @@
 * [Edit Current User](#users-edit)
 * [Add User](#users-add)
 * [Delete User](#users-delete)
-* [Edit Another User](#users-edit-another-user)
 
 ## Users List
 ### Description
@@ -96,28 +95,6 @@ Deletes a User
 [
   "local\\david",
   "superuser\\admin"
-]
-```
-### HTTP Response Codes
-* `200` `OK`
-* `400` `BadRequest`
-### User Permissions Required
-* `Users: Add, Edit or Delete All Users`
-
-## Users Edit Another User
-### Description
-Edits another User, not the Current. For Super Users and Administrators
-### URL
-`POST` `multiplug/users/edit`
-### Data
-* `String` `username`
-* `String` `passwordcurrent`
-* `String` `passwordnew`
-* `String` `usernamenew` Optional
-### JSON Response Example
-```
-[
- TODO
 ]
 ```
 ### HTTP Response Codes
