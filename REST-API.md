@@ -59,7 +59,7 @@ Permissions are User level
 * `GET` `multiplug/diagnostics/logs/extensions/{extension}/list`
 * `GET` `multiplug/diagnostics/logs/extensions/{extension}/view/{file}`
 
-### [Users](REST-Users)
+### [Users](REST-API-Users)
 * GET `multiplug/users/list`
 * GET `multiplug/users/domains`
 * POST `multiplug/users/add`
