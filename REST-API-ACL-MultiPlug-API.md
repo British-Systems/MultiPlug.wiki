@@ -214,7 +214,7 @@ List the API Permissions and their codes
 * `200` `OK`
 * `400` `BadRequest`
 ### User Permissions Required
-* `Users: Administrate Groups`
+* `Users: Administrate REST API`
 
 ## APIs Users and Groups
 ### Description
