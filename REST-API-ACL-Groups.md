@@ -24,7 +24,8 @@ List the Groups
 
 ## Groups Add
 ### Description
-Adds a new group, and optionally added a user to it.
+* Adds a new group.
+* Adds a new user to an existing group.
 ### URL
 `POST` `multiplug/users/acl/groups/add`
 ### Data
