@@ -40,3 +40,63 @@ Lists the Users and Groups assigned to Routes
 * `200` `OK`
 ### User Permissions Required
 * `Users: Administrate Page URL Routes`
+
+## Routes Add
+### Description
+* Adds a new route.
+* Adds a new user to an existing route.
+* Adds a new group to an existing route.
+### URL
+`POST` `multiplug/users/acl/groups/add`
+### Data
+* `String` `route`
+* `String` `user` Optional
+* `String` `group` Optional
+### JSON Response Example
+```
+[
+    {
+        "route": "/apps/*",
+        "users": [],
+        "groups": [
+            "Administrators",
+            "Operators"
+        ]
+    },
+    {
+        "route": "/extensions/*",
+        "users": [],
+        "groups": [
+            "Administrators"
+        ]
+    }[
+    {
+        "route": "/apps/*",
+        "users": [],
+        "groups": [
+            "Administrators",
+            "Operators"
+        ]
+    },
+    {
+        "route": "/extensions/*",
+        "users": [],
+        "groups": [
+            "Administrators"
+        ]
+    },
+    {
+        "route": "/newroute/",
+        "users": [
+            "local\\david"
+        ],
+        "groups": []
+    }
+]
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `BadRequest`
+### User Permissions Required
+* `Users: Administrate Page URL Routes`
