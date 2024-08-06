@@ -80,10 +80,10 @@ Permissions are User level
 * POST `multiplug/users/acl/routes/remove`
 
 #### [MultiPlug API](REST-API-ACL-MultiPlug-API)
-* GET `multiplug/users/acl/api`
+* GET `multiplug/users/acl/api/list`
 * POST `multiplug/users/acl/api/add`
 * POST `multiplug/users/acl/api/remove`
-* GET `multiplug/users/acl/api/list`
+* GET `multiplug/users/acl/api`
 
 ### [Authentication](REST-Authentication)
 * POST `multiplug/authentication`
