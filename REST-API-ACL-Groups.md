@@ -57,3 +57,35 @@ List the Groups
 * `400` `BadRequest`
 ### User Permissions Required
 * `Users: Administrate Groups`
+
+## Groups Remove
+### Description
+* Removes a user from an existing group.
+* Removes a group.
+### URL
+`POST` `multiplug/users/acl/groups/remove`
+### Data
+* `String` `group`
+* `String` `user` Optional
+### JSON Response Example
+```
+[
+    {
+        "name": "Administrators",
+        "users": [
+            "local\\david"
+        ]
+    },
+    {
+        "name": "Operators",
+        "users": [
+            "local\\fred"
+        ]
+    }
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `BadRequest`
+### User Permissions Required
+* `Users: Administrate Groups`
