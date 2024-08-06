@@ -47,7 +47,7 @@ Lists the Users and Groups assigned to Routes
 * Adds a new user to an existing route.
 * Adds a new group to an existing route.
 ### URL
-`POST` `multiplug/users/acl/groups/add`
+`POST` `multiplug/users/acl/routes/add`
 ### Data
 * `String` `route`
 * `String` `user` Optional
@@ -93,6 +93,50 @@ Lists the Users and Groups assigned to Routes
         "groups": []
     }
 ]
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+* `400` `BadRequest`
+### User Permissions Required
+* `Users: Administrate Page URL Routes`
+
+## Routes Remove
+### Description
+* Deletes a route.
+* Removes a user to an existing route.
+* Removes a group to an existing route.
+### URL
+`POST` `multiplug/users/acl/route/remove`
+### Data
+* `String` `route`
+* `String` `user` Optional
+* `String` `group` Optional
+### JSON Response Example
+```
+[
+    {
+        "route": "/apps/*",
+        "users": [],
+        "groups": [
+            "Administrators",
+            "Operators"
+        ]
+    },
+    {
+        "route": "/extensions/*",
+        "users": [],
+        "groups": [
+            "Administrators"
+        ]
+    },
+    {
+        "route": "/settings/*",
+        "users": [],
+        "groups": [
+            "Administrators"
+        ]
+    }
 ]
 ```
 ### HTTP Response Codes
