@@ -89,3 +89,30 @@ List the Groups
 * `400` `BadRequest`
 ### User Permissions Required
 * `Users: Administrate Groups`
+
+## Groups Users
+### Description
+Lists the Users in the Groups
+### URL
+`GET` `multiplug/users/acl/groups/list`
+### JSON Response Example
+```
+[
+    {
+        "name": "Administrators",
+        "users": [
+            "local\\david"
+        ]
+    },
+    {
+        "name": "Operators",
+        "users": [
+            "local\\fred"
+        ]
+    }
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Users: Administrate Groups`
