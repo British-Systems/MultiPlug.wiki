@@ -1,8 +1,8 @@
 [<<- Back to REST API Home](REST-API)
 ## Index
 * [List Groups](#groups-list)
-* [Add Group](#groups-add)
-* [Remove Group](#groups-remove)
+* [Add Group or User to Group](#groups-add)
+* [Remove Group or User from Group](#groups-remove)
 * [Users in Groups](#groups-users)
 
 ## Groups List
