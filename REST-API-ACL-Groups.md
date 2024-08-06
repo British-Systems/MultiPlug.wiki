@@ -32,26 +32,24 @@ Adds a new group, and optionally added a user to it.
 * `String` `user` Optional
 ### JSON Response Example
 ```
-{
-    "groups": [
-        {
-            "name": "Administrators",
-            "users": [
-                "local\\david"
-            ]
-        },
-        {
-            "name": "Operators",
-            "users": [
-                "local\\fred"
-            ]
-        },
-        {
-            "name": "newgroup",
-            "users": []
-        }
-    ]
-}
+[
+    {
+        "name": "Administrators",
+        "users": [
+            "local\\david"
+        ]
+    },
+    {
+        "name": "Operators",
+        "users": [
+            "local\\fred"
+        ]
+    },
+    {
+        "name": "newgroup",
+        "users": []
+    }
+]
 ```
 ### HTTP Response Codes
 * `200` `OK`
