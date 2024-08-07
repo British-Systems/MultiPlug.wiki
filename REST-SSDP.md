@@ -28,7 +28,7 @@ Returns the current SSDP XML description of MultiPlug
   <serviceList>
    <service/>
   </serviceList>
-  <presentationURL>http://192.168.1.40:80/</presentationURL>
+  <presentationURL>http://192.168.1.2:80/</presentationURL>
   <iconList>
    <icon>
     <mimetype>image/png</mimetype>
