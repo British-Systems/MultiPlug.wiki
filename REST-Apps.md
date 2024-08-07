@@ -2,7 +2,7 @@
 ## Index
 * [List Apps](#list-apps)
 
-## Authentication Providers
+## List Apps
 ### Description
 Lists all the Apps of each MultiPlug Extension.
 ### URL
