@@ -94,25 +94,26 @@ Permissions are User level
 * POST `multiplug/authentication/providers/delete`
 * POST `multiplug/authentication/providers/enable`
 
-### Apps
+### [Apps](REST-Apps)
 * GET `multiplug/apps`
 
-### Events
+### [Events](REST-Events)
 * GET `multiplug/events`
 
-### SSDP
+### [SSDP](REST-SSDP)
 * GET `multiplug/ssdp/`
 
-### Actions
+### [Actions](REST-Actions)
 * POST `multiplug/actions/deploy`
 
-### Status
+### [Status](REST-Status)
 * GET `multiplug/status`
+* POST `multiplug/status/update`
 
-### Side Load
+### [Sideload](REST-Sideload)
 * POST `multiplug/sideload`
 
-### Setup
+### [Setup](REST-Setup)
 * GET POST `multiplug/setup`
 * POST `multiplug/setup/license`
 
