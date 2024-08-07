@@ -60,67 +60,67 @@ Permissions are User level
 * `GET` `multiplug/diagnostics/logs/extensions/{extension}/view/{file}`
 
 ### [Users](REST-API-Users)
-* GET `multiplug/users/list`
-* GET `multiplug/users/domains`
-* POST `multiplug/users/add`
-* POST `multiplug/users/edit`
-* POST `multiplug/users/delete`
+* `GET` `multiplug/users/list`
+* `GET` `multiplug/users/domains`
+* `POST` `multiplug/users/add`
+* `POST` `multiplug/users/edit`
+* `POST` `multiplug/users/delete`
 
 ### Users Access Control List
 
 #### [Groups](REST-API-ACL-Groups)
-* GET `multiplug/users/acl/groups/list`
-* POST `multiplug/users/acl/groups/add`
-* POST `multiplug/users/acl/groups/remove`
-* GET `multiplug/users/acl/groups`
+* `GET` `multiplug/users/acl/groups/list`
+* `POST` `multiplug/users/acl/groups/add`
+* `POST` `multiplug/users/acl/groups/remove`
+* `GET` `multiplug/users/acl/groups`
 
 #### [Page URL Routes](REST-API-ACL-Routes)
-* GET `multiplug/users/acl/routes`
-* POST `multiplug/users/acl/routes/add`
-* POST `multiplug/users/acl/routes/remove`
+* `GET` `multiplug/users/acl/routes`
+* `POST` `multiplug/users/acl/routes/add`
+* `POST` `multiplug/users/acl/routes/remove`
 
 #### [MultiPlug API](REST-API-ACL-MultiPlug-API)
-* GET `multiplug/users/acl/api/list`
-* POST `multiplug/users/acl/api/add`
-* POST `multiplug/users/acl/api/remove`
-* GET `multiplug/users/acl/api`
+* `GET` `multiplug/users/acl/api/list`
+* `POST` `multiplug/users/acl/api/add`
+* `POST` `multiplug/users/acl/api/remove`
+* `GET` `multiplug/users/acl/api`
 
 ### [Authentication](REST-Authentication)
-* POST `multiplug/authentication`
-* GET `multiplug/authentication/logout`
-* GET `multiplug/authentication/providers`
-* GET `multiplug/authentication/providers/list`
-* POST `multiplug/authentication/providers/add`
-* POST `multiplug/authentication/providers/delete`
-* POST `multiplug/authentication/providers/enable`
+* `POST` `multiplug/authentication`
+* `GET` `multiplug/authentication/logout`
+* `GET` `multiplug/authentication/providers`
+* `GET` `multiplug/authentication/providers/list`
+* `POST` `multiplug/authentication/providers/add`
+* `POST` `multiplug/authentication/providers/delete`
+* `POST` `multiplug/authentication/providers/enable`
 
 ### [Apps](REST-Apps)
-* GET `multiplug/apps`
+* `GET` `multiplug/apps`
 
 ### [Events](REST-Events)
-* GET `multiplug/events`
+* `GET` `multiplug/events`
 
 ### [SSDP](REST-SSDP)
-* GET `multiplug/ssdp/`
+* `GET` `multiplug/ssdp/`
 
 ### [Actions](REST-Actions)
-* POST `multiplug/actions/deploy`
+* `POST` `multiplug/actions/deploy`
 
 ### [Status](REST-Status)
-* GET `multiplug/status`
-* POST `multiplug/status/update`
+* `GET` `multiplug/status`
+* `POST` `multiplug/status/update`
 
 ### [Sideload](REST-Sideload)
-* POST `multiplug/sideload`
+* `POST` `multiplug/sideload`
 
 ### [Setup](REST-Setup)
-* GET POST `multiplug/setup`
-* POST `multiplug/setup/license`
+* `GET` `POST` `multiplug/setup`
+* `POST` `multiplug/setup/license`
 
 ### [Extension Permissions](REST-API-Extension-Permissions)
-* GET `multiplug/permissions/list`
-* POST `multiplug/permissions/add`
-* POST `multiplug/permissions/remove`
+* `GET` `multiplug/permissions/list`
+* `POST` `multiplug/permissions/add`
+* `POST` `multiplug/permissions/remove`
 
 ### [Housekeeping](REST-API-Housekeeping)
 * `GET` `multiplug/housekeeping/files/system/list`
