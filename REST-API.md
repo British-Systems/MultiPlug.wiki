@@ -114,7 +114,7 @@ Permissions are User level
 * `POST` `multiplug/sideload`
 
 ### [Setup](REST-Setup)
-* `GET` `POST` `multiplug/setup`
+* `POST` `multiplug/setup`
 * `POST` `multiplug/setup/license`
 
 ### [Extension Permissions](REST-API-Extension-Permissions)
