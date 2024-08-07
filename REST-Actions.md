@@ -4,7 +4,7 @@
 
 ## Deploy
 ### Description
-Deploys any changes of Events and subscriptions and Maps these up. Also Saves the Recipe to disk. 
+Deploys any changes of Events and Subscriptions and Maps these up. Also Saves the Recipe to disk. 
 ### URL
 `POST` `multiplug/actions/deploy`
 ### HTTP Response Codes
