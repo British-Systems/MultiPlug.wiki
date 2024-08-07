@@ -2,6 +2,8 @@
 ## Index
 * [Status](#current-status)
 * [Software Update Status](#software-update-status)
+* [Software Update Refresh](#software-update-refresh)
+
 
 ## Current Status
 ### Description
@@ -53,6 +55,17 @@ Gets the Status of Software Updates via a Internet Connection
   }
 ]
 ```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Update MultiPlug Core Software`
+
+## Software Update Status
+### Description
+Refreshed the Status of Software Updates via a Internet Connection
+### URL
+`POST` `multiplug/status/update`
+
 ### HTTP Response Codes
 * `200` `OK`
 ### User Permissions Required
