@@ -4,7 +4,7 @@
 
 ## Sideload
 ### Description
-Returns the MultiPlug Status
+Sideloads the software update as a .nupkg file.
 ### URL
 `POST` `multiplug/sideload`
 ### HTTP Response Codes
