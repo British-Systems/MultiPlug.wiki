@@ -23,7 +23,7 @@ Sideloads the software update as a .nupkg file.
 ### Description
 Sideloads the software license as a .xml file.
 ### Data
-`xml file`
+* `xml file`
 ### URL
 `POST` `multiplug/setup/license`
 ### HTTP Response Codes
