@@ -5,6 +5,8 @@
 ## Sideload
 ### Description
 Sideloads the software update as a .nupkg file.
+### Data
+`multipart/form-data`
 ### URL
 `POST` `multiplug/sideload`
 ### HTTP Response Codes
