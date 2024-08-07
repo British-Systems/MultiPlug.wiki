@@ -5,7 +5,7 @@
 
 ## Current Status
 ### Description
-Returns the MultiPlug Environment values
+Returns the MultiPlug Status
 ### URL
 `GET` `multiplug/status`
 ### JSON Response Example
