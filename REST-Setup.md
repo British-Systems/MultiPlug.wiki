@@ -7,11 +7,11 @@
 ### Description
 Sideloads the software update as a .nupkg file.
 ### Data
-`String` `username`
-`String` `password`
-`String` `passwordagain`
-`String` `language`
-`String` `country`
+* `String` `username`
+* `String` `password`
+* `String` `passwordagain`
+* `String` `language`
+* `String` `country`
 ### URL
 `POST` `multiplug/setup`
 ### HTTP Response Codes
