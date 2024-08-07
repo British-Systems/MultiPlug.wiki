@@ -60,7 +60,7 @@ Gets the Status of Software Updates via a Internet Connection
 ### User Permissions Required
 * `Update MultiPlug Core Software`
 
-## Software Update Status
+## Software Update Refresh
 ### Description
 Refreshed the Status of Software Updates via a Internet Connection
 ### URL
