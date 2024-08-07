@@ -35,7 +35,7 @@ Returns the current SSDP XML description of MultiPlug
     <width>128</width>
     <height>128</height>
     <depth>32</depth>
-    <url>http://192.168.1.40:80/multiplug/ssdp/ssdp.png</url>
+    <url>http://192.168.1.2:80/multiplug/ssdp/ssdp.png</url>
    </icon>
   </iconList>
  </device>
