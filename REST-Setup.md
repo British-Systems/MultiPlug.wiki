@@ -5,7 +5,7 @@
 
 ## Setup MultiPlug
 ### Description
-Sideloads the software update as a .nupkg file.
+Sets the Super User Account and Environment settings
 ### Data
 * `String` `username`
 * `String` `password`
