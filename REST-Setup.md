@@ -23,7 +23,7 @@ Sets the Super User Account and Environment settings
 ### Description
 Sideloads the software license as a .xml file.
 ### Data
-* `xml file`
+* `multipart/form-data`
 ### URL
 `POST` `multiplug/setup/license`
 ### HTTP Response Codes
