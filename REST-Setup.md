@@ -27,6 +27,6 @@ Sideloads the software license as a .xml file.
 ### URL
 `POST` `multiplug/setup/license`
 ### HTTP Response Codes
-* `302` `Redirect` - Redirects to home page
+* `302` `Redirect`
 ### User Permissions Required
 * None (One Time Super User Setup)
