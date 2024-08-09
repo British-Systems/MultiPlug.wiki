@@ -13,56 +13,11 @@ List the Permissions
 ### JSON Response Example
 ```
 [
-  {
-    "permission": "Shutdown",
-    "extensions": [
-      {
-        "assembly": "MultiPlug.Ext.Recipe.File",
-        "version": ""
-      }
-    ],
-    "users": []
-  },
-  {
-    "permission": "Restart",
-    "extensions": [
-      {
-        "assembly": "MultiPlug.Ext.Recipe.File",
-        "version": ""
-      }
-    ],
-    "users": []
-  },
-  {
-    "permission": "InstallExtensions",
-    "extensions": [
-      {
-        "assembly": "MultiPlug.Ext.Recipe.File",
-        "version": ""
-      }
-    ],
-    "users": []
-  },
-  {
-    "permission": "SaveRecipes",
-    "extensions": [
-      {
-        "assembly": "MultiPlug.Ext.Recipe.File",
-        "version": ""
-      }
-    ],
-    "users": []
-  },
-  {
-    "permission": "LoadRecipes",
-    "extensions": [
-      {
-        "assembly": "MultiPlug.Ext.Recipe.File",
-        "version": ""
-      }
-    ],
-    "users": []
-  }
+  "Shutdown",
+  "Restart",
+  "InstallExtensions",
+  "SaveRecipes",
+  "LoadRecipes"
 ]
 ```
 ### HTTP Response Codes
