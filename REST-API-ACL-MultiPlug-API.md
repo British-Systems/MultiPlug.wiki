@@ -7,7 +7,7 @@
 
 ## APIs List
 ### Description
-List the API Permissions and their associated friendly names
+List the API Permissions numbers and their associated friendly names
 ### URL
 `GET` `multiplug/users/acl/api/list`
 ### JSON Response Example
