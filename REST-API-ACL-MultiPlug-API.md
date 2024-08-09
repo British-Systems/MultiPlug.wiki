@@ -13,126 +13,126 @@ List the API Permissions and their codes
 ### JSON Response Example
 ```
 [
-    {
-        "code": 0,
-        "frendlyName": "Unrestricted"
-    },
-    {
-        "code": 1,
-        "frendlyName": "List: Apps"
-    },
-    {
-        "code": 6,
-        "frendlyName": "List: Settings Apps"
-    },
-    {
-        "code": 12,
-        "frendlyName": "Environment"
-    },
-    {
-        "code": 10,
-        "frendlyName": "Configuration"
-    },
-    {
-        "code": 11,
-        "frendlyName": "Localisation"
-    },
-    {
-        "code": 29,
-        "frendlyName": "License"
-    },
-    {
-        "code": 3,
-        "frendlyName": "Sideload Software Updates"
-    },
-    {
-        "code": 4,
-        "frendlyName": "System Status"
-    },
-    {
-        "code": 5,
-        "frendlyName": "Update MultiPlug Core Software"
-    },
-    {
-        "code": 2,
-        "frendlyName": "Extensions: List and Events"
-    },
-    {
-        "code": 7,
-        "frendlyName": "Extensions: Enable or Disable"
-    },
-    {
-        "code": 8,
-        "frendlyName": "Extensions: Load or UnLoad"
-    },
-    {
-        "code": 9,
-        "frendlyName": "Extensions: Remove"
-    },
-    {
-        "code": 16,
-        "frendlyName": "Extensions: List Permissions"
-    },
-    {
-        "code": 17,
-        "frendlyName": "Extensions: Add or Remove Permissions"
-    },
-    {
-        "code": 18,
-        "frendlyName": "Users: List"
-    },
-    {
-        "code": 19,
-        "frendlyName": "Users: List Domains"
-    },
-    {
-        "code": 25,
-        "frendlyName": "Users: List Groups"
-    },
-    {
-        "code": 21,
-        "frendlyName": "Users: Edit Current User"
-    },
-    {
-        "code": 20,
-        "frendlyName": "Users: Add, Edit or Delete All Users"
-    },
-    {
-        "code": 22,
-        "frendlyName": "Users: Administrate Groups"
-    },
-    {
-        "code": 23,
-        "frendlyName": "Users: Administrate Page URL Routes"
-    },
-    {
-        "code": 24,
-        "frendlyName": "Users: Administrate REST API"
-    },
-    {
-        "code": 27,
-        "frendlyName": "Users: List Authentication Providers"
-    },
-    {
-        "code": 26,
-        "frendlyName": "Users: Administrate Authentication Providers"
-    },
-    {
-        "code": 28,
-        "frendlyName": "Actions: Deploy"
-    },
-    {
-        "code": 13,
-        "frendlyName": "Diagnostics: List or View Logs"
-    },
-    {
-        "code": 14,
-        "frendlyName": "Housekeeping: List or View Files"
-    },
-    {
-        "code": 15,
-        "frendlyName": "Housekeeping: Delete Files"
-    }
+  {
+    "permission": 0,
+    "frendlyName": "Unrestricted"
+  },
+  {
+    "permission": 1,
+    "frendlyName": "List: Apps"
+  },
+  {
+    "permission": 2,
+    "frendlyName": "List: Settings Apps"
+  },
+  {
+    "permission": 3,
+    "frendlyName": "Environment"
+  },
+  {
+    "permission": 4,
+    "frendlyName": "Configuration"
+  },
+  {
+    "permission": 5,
+    "frendlyName": "Localisation"
+  },
+  {
+    "permission": 6,
+    "frendlyName": "License"
+  },
+  {
+    "permission": 7,
+    "frendlyName": "Sideload Software Updates"
+  },
+  {
+    "permission": 8,
+    "frendlyName": "System Status"
+  },
+  {
+    "permission": 9,
+    "frendlyName": "Update MultiPlug Core Software"
+  },
+  {
+    "permission": 10,
+    "frendlyName": "Extensions: List and Events"
+  },
+  {
+    "permission": 11,
+    "frendlyName": "Extensions: Enable or Disable"
+  },
+  {
+    "permission": 12,
+    "frendlyName": "Extensions: Load or UnLoad"
+  },
+  {
+    "permission": 13,
+    "frendlyName": "Extensions: Remove"
+  },
+  {
+    "permission": 14,
+    "frendlyName": "Extensions: List Permissions"
+  },
+  {
+    "permission": 15,
+    "frendlyName": "Extensions: Add or Remove Permissions"
+  },
+  {
+    "permission": 16,
+    "frendlyName": "Users: List"
+  },
+  {
+    "permission": 17,
+    "frendlyName": "Users: List Domains"
+  },
+  {
+    "permission": 18,
+    "frendlyName": "Users: List Groups"
+  },
+  {
+    "permission": 19,
+    "frendlyName": "Users: Edit Current User"
+  },
+  {
+    "permission": 20,
+    "frendlyName": "Users: Add, Edit or Delete All Users"
+  },
+  {
+    "permission": 21,
+    "frendlyName": "Users: Administrate Groups"
+  },
+  {
+    "permission": 22,
+    "frendlyName": "Users: Administrate Page URL Routes"
+  },
+  {
+    "permission": 23,
+    "frendlyName": "Users: Administrate REST API"
+  },
+  {
+    "permission": 24,
+    "frendlyName": "Users: List Authentication Providers"
+  },
+  {
+    "permission": 25,
+    "frendlyName": "Users: Administrate Authentication Providers"
+  },
+  {
+    "permission": 26,
+    "frendlyName": "Actions: Deploy"
+  },
+  {
+    "permission": 27,
+    "frendlyName": "Diagnostics: List or View Logs"
+  },
+  {
+    "permission": 28,
+    "frendlyName": "Housekeeping: List or View Files"
+  },
+  {
+    "permission": 29,
+    "frendlyName": "Housekeeping: Delete Files"
+  }
 ]
 ```
 ### HTTP Response Codes
