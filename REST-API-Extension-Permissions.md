@@ -1,6 +1,6 @@
 [<<- Back to REST API Home](REST-API)
 ## Index
-* [List Extension Permissions](#extension-permissions-list)
+* [List Extension Permissions Options](#extension-permissions-list)
 * [Add Extension Permissions](#extension-permissions-add)
 * [Remove Extension Permissions](#extension-permissions-remove)
 
