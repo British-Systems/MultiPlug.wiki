@@ -70,9 +70,9 @@ Permissions are User level
 
 #### [Groups](REST-API-ACL-Groups)
 * `GET` `multiplug/users/acl/groups/list`
+* `GET` `multiplug/users/acl/groups`
 * `POST` `multiplug/users/acl/groups/add`
 * `POST` `multiplug/users/acl/groups/remove`
-* `GET` `multiplug/users/acl/groups`
 
 #### [Page URL Routes](REST-API-ACL-Routes)
 * `GET` `multiplug/users/acl/routes`
@@ -81,6 +81,7 @@ Permissions are User level
 
 #### [MultiPlug API](REST-API-ACL-MultiPlug-API)
 * `GET` `multiplug/users/acl/api/list`
+
 * `POST` `multiplug/users/acl/api/add`
 * `POST` `multiplug/users/acl/api/remove`
 * `GET` `multiplug/users/acl/api`
