@@ -1,9 +1,9 @@
 [<<- Back to REST API Home](REST-API)
 ## Index
 * [List the API Permissions](#apis-list)
+* [Users in Groups](#apis-users-and-groups)
 * [Add a Group or User to API Permission](#apis-add)
 * [Remove a Group or User a API Permission](#apis-remove)
-* [Users in Groups](#apis-users-and-groups)
 
 ## APIs List
 ### Description
@@ -140,6 +140,41 @@ List the API Permissions and their codes
 ### User Permissions Required
 * `Users: Administrate REST API`
 
+## APIs Users and Groups
+### Description
+Lists the Users and Groups in the API Permission collection
+### URL
+`GET` `multiplug/users/acl/api`
+### JSON Response Example
+```
+[
+    {
+        "permission": 1,
+        "friendlyName": "List: Apps",
+        "users": [],
+        "groups": []
+    },
+    {
+        "permission": 2,
+        "friendlyName": "Extensions: List and Events",
+        "users": [],
+        "groups": []
+    },
+    {
+        "permission": 5,
+        "friendlyName": "Update MultiPlug Core Software",
+        "users": [],
+        "groups": [
+            "Administrators"
+        ]
+    }
+]
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Users: Administrate REST API`
+
 ## APIs Add
 ### Description
 * Adds a new API Permission.
@@ -213,40 +248,5 @@ List the API Permissions and their codes
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `BadRequest`
-### User Permissions Required
-* `Users: Administrate REST API`
-
-## APIs Users and Groups
-### Description
-Lists the Users and Groups in the API Permission collection
-### URL
-`GET` `multiplug/users/acl/api`
-### JSON Response Example
-```
-[
-    {
-        "permission": 1,
-        "friendlyName": "List: Apps",
-        "users": [],
-        "groups": []
-    },
-    {
-        "permission": 2,
-        "friendlyName": "Extensions: List and Events",
-        "users": [],
-        "groups": []
-    },
-    {
-        "permission": 5,
-        "friendlyName": "Update MultiPlug Core Software",
-        "users": [],
-        "groups": [
-            "Administrators"
-        ]
-    }
-]
-```
-### HTTP Response Codes
-* `200` `OK`
 ### User Permissions Required
 * `Users: Administrate REST API`
