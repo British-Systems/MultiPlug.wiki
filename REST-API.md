@@ -81,10 +81,9 @@ Permissions are User level
 
 #### [MultiPlug API](REST-API-ACL-MultiPlug-API)
 * `GET` `multiplug/users/acl/api/list`
-
+* `GET` `multiplug/users/acl/api`
 * `POST` `multiplug/users/acl/api/add`
 * `POST` `multiplug/users/acl/api/remove`
-* `GET` `multiplug/users/acl/api`
 
 ### [Authentication](REST-Authentication)
 * `POST` `multiplug/authentication`
