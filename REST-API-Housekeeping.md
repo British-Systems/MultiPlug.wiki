@@ -69,7 +69,7 @@ Returns the contents of a file
 ### Description
 Deletes the file
 ### URL
-`POST` `multiplug/housekeeping/files/system/view/{file}`
+`POST` `multiplug/housekeeping/files/system/delete/{file}`
 ### Data
 `{file}` Replace for the file name
 
