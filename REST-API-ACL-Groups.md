@@ -94,7 +94,7 @@ List the Groups
 ### Description
 Lists the Users in the Groups
 ### URL
-`GET` `multiplug/users/acl/groups/list`
+`GET` `multiplug/users/acl/groups/`
 ### JSON Response Example
 ```
 [
