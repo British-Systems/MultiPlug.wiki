@@ -47,7 +47,7 @@ Edits the a User
 ### URL
 `POST` `multiplug/users/edit`
 ### Data
-* `String` `username`
+* `String` `username` with domain eg `domain\username`
 * `String` `password`
 * `String` `passwordnew`
 * `String` `usernamenew` Optional
@@ -86,7 +86,7 @@ Deletes a User
 ### URL
 `POST` `multiplug/users/delete`
 ### Data
-* `String` `username`
+* `String` `username` with domain eg `domain\username`
 ### JSON Response Example
 ```
 [
