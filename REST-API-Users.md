@@ -51,12 +51,6 @@ Edits the a User
 * `String` `password`
 * `String` `passwordnew`
 * `String` `usernamenew` Optional
-### JSON Response Example
-```
-[
-TODO
-]
-```
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `BadRequest`
@@ -82,6 +76,7 @@ Adds a New User
 ```
 ### HTTP Response Codes
 * `200` `OK`
+* `400` `BadRequest`
 ### User Permissions Required
 * `Users: Add, Edit or Delete All Users`
 
