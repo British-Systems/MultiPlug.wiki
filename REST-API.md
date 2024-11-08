@@ -65,6 +65,8 @@ Permissions are User level
 * `POST` `multiplug/users/add`
 * `POST` `multiplug/users/edit`
 * `POST` `multiplug/users/delete`
+* `POST` `multiplug/users/tokens/add`
+* `POST` `multiplug/users/tokens/delete`
 
 ### Users Access Control List
 
