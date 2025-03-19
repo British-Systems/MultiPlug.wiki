@@ -92,6 +92,17 @@ Mutes a Notification by ID
 ### Data
 * `String` `source` The Source, normally being a Extension name as MultiPlug.Ext.Example
 * `String` `type` Optional. The Notification type, which is Source defined.
+### JSON Response Example
+```
+{
+    "muted": [
+        {
+            "source": "multiplug.ext.demo",
+            "type": "advisory"
+        }
+    ]
+}
+```
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request`
@@ -106,6 +117,17 @@ Unmutes a Notification by ID
 ### Data
 * `String` `source` The Source, normally being a Extension name as MultiPlug.Ext.Example
 * `String` `type` Optional. The Notification type, which is Source defined.
+### JSON Response Example
+```
+{
+    "muted": [
+        {
+            "source": "multiplug.ext.demo",
+            "type": "advisory"
+        }
+    ]
+}
+```
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request`
@@ -117,9 +139,17 @@ Unmutes a Notification by ID
 Returns a list of Muted a Notifications
 ### URL
 `POST` `multiplug/notifications/muted`
-### Data
-* `{extension}` Replace for the Extension Assembly name
-* `{file}` Replace for the file name
+### JSON Response Example
+```
+{
+    "muted": [
+        {
+            "source": "multiplug.ext.demo",
+            "type": "advisory"
+        }
+    ]
+}
+```
 ### HTTP Response Codes
 * `200` `OK`
 ### User Permissions Required
