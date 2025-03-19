@@ -14,24 +14,9 @@ Returns the number of Notifications
 `GET` `multiplug/notifications/count`
 ### JSON Response Example
 ```
-[
-  {
-    "fullName": "MultiPlug.Core-27062024.log",
-    "orphan": true
-  },
-  {
-    "fullName": "MultiPlug.Core-28062024.log",
-    "orphan": true
-  },
-  {
-    "fullName": "MultiPlug.Core-29062024.log",
-    "orphan": true
-  },
-  {
-    "fullName": "MultiPlug.Core.EN.def",
-    "orphan": true
-  }
-]
+{
+    "count": 2
+}
 ```
 ### HTTP Response Codes
 * `200` `OK`
