@@ -1,0 +1,1 @@
+* An MultiPlug instance will reply it's SSDP Description using the Beacon ID of `urn:schemas-upnp-org:service:MultiPlug:1`
