@@ -91,7 +91,7 @@ Mutes a Notification by ID
 `POST` `multiplug/notifications/mute`
 ### Data
 * `String` `source` The Source, normally being a Extension name as MultiPlug.Ext.Example
-* `String` `type` The Notification type, which is Source defined.
+* `String` `type` Optional. The Notification type, which is Source defined.
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request`
@@ -105,7 +105,7 @@ Unmutes a Notification by ID
 `POST` `multiplug/notifications/unmute`
 ### Data
 * `String` `source` The Source, normally being a Extension name as MultiPlug.Ext.Example
-* `String` `type` The Notification type, which is Source defined.
+* `String` `type` Optional. The Notification type, which is Source defined.
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request`
