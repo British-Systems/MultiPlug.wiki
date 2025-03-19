@@ -44,3 +44,26 @@ Returns the current SSDP XML description of MultiPlug
 ```
 ### HTTP Response Codes
 * `200` `OK`
+
+## SSDP Discover
+### Description
+Returns a list of other Multiplug instances found on the local network
+### URL
+`GET` `multiplug/ssdp/discover`
+### JSON Response Example
+```
+{
+    "discovered": [
+        {
+            "presentationURL": "http://192.168.1.52:80/",
+            "friendlyName": "RasPi-1"
+        },
+        {
+            "presentationURL": "http://192.168.1.11:80/",
+            "friendlyName": "RasPi-2"
+        }
+    ]
+}
+```
+### HTTP Response Codes
+* `200` `OK`
