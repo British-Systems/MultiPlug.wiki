@@ -145,4 +145,3 @@ Permissions are User level
 * `POST` `multiplug/notifications/mute`
 * `POST` `multiplug/notifications/unmute`
 * `POST` `multiplug/notifications/muted`
-* `GET` `multiplug/notifications/list`
