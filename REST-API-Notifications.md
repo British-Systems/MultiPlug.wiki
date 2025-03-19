@@ -86,7 +86,7 @@ Deletes a Notification
 
 ## Notification Mute
 ### Description
-Mutes a Notification by ID
+Mutes Notifications by Source or, Source and Type
 ### URL
 `POST` `multiplug/notifications/mute`
 ### Data
@@ -111,7 +111,7 @@ Mutes a Notification by ID
 
 ## Notification Unmute
 ### Description
-Unmutes a Notification by ID
+Unmutes Notifications by Source or, Source and Type
 ### URL
 `POST` `multiplug/notifications/unmute`
 ### Data
