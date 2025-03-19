@@ -1,3 +1,5 @@
+### MultiPlug Network Discovery
+
 * MultiPlug runs the [Simple Service Discovery Protocol](https://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol) listing to broadcast IP Address `239.255.255.250` on port `1900`.
 * An MultiPlug instance will reply its [SSDP Description](https://github.com/British-Systems/MultiPlug/wiki/REST-SSDP#ssdp-description) using the Beacon ID of:
 
