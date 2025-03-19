@@ -29,8 +29,8 @@ Returns a list of Notifications
 ### URL
 `GET` `multiplug/notifications/list`
 ### Data
-`number` `count` The maximum number of notifications to return
-`number` `page` The division of all the notifications for Pagination. Minimum value should be 1
+* `number` `count` The maximum number of notifications to return
+* `number` `page` The division of all the notifications for Pagination. Minimum value should be 1
 ### JSON Response Example
 ```
 {
