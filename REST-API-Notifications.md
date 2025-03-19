@@ -67,7 +67,7 @@ Returns a list of Notifications
 
 ## Notification Delete
 ### Description
-Deletes the file
+Deletes a Notification
 ### URL
 `POST` `multiplug/notifications/delete`
 ### Data
