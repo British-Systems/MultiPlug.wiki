@@ -1,6 +1,7 @@
 [<<- Back to REST API Home](REST-API)
 ## Index
 * [Get SSDP Description](#ssdp-description)
+* [Discovery Other Multiplug](#ssdp-discover)
 
 ## SSDP Description
 ### Description
