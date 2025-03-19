@@ -29,8 +29,8 @@ Returns a list of Notifications
 ### URL
 `GET` `multiplug/notifications/list`
 ### Data
-* `Number` `count` The maximum number of notifications to return
-* `Number` `page` The division of all the notifications for Pagination. Minimum value should be 1
+* `Number` `Count` The maximum number of notifications to return
+* `Number` `Page` The division of all the notifications for Pagination. Minimum value should be 1
 ### JSON Response Example
 ```
 {
@@ -90,8 +90,8 @@ Mutes Notifications by Source or, Source and Type
 ### URL
 `POST` `multiplug/notifications/mute`
 ### Data
-* `String` `source` The Source, normally being a Extension name as MultiPlug.Ext.Example
-* `String` `type` Optional. The Notification type, which is Source defined.
+* `String` `Source` The Source, normally being a Extension name as MultiPlug.Ext.Example
+* `String` `Type` Optional. The Notification type, which is Source defined.
 ### JSON Response Example
 ```
 {
@@ -115,8 +115,8 @@ Unmutes Notifications by Source or, Source and Type
 ### URL
 `POST` `multiplug/notifications/unmute`
 ### Data
-* `String` `source` The Source, normally being a Extension name as MultiPlug.Ext.Example
-* `String` `type` Optional. The Notification type, which is Source defined.
+* `String` `Source` The Source, normally being a Extension name as MultiPlug.Ext.Example
+* `String` `Type` Optional. The Notification type, which is Source defined.
 ### JSON Response Example
 ```
 {
