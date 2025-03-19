@@ -106,7 +106,6 @@ Unmutes a Notification by ID
 ### Data
 * `String` `source` The Source, normally being a Extension name as MultiPlug.Ext.Example
 * `String` `type` The Notification type, which is Source defined.
-```
 ### HTTP Response Codes
 * `200` `OK`
 * `400` `Bad Request`
