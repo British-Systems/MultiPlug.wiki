@@ -52,7 +52,7 @@ Returns a list of Notifications
             "type": "Advisory",
             "assignedTo": null,
             "time": "2025-03-19T13:24:22+00:00",
-            "message": "Verbose logging is enabled. To prevent a performance reduction it is recommended to disable Verbose logging.",
+            "message": "Verbose logging is enabled.",
             "href": "",
             "sourceMuted": false,
             "typeMuted": false
