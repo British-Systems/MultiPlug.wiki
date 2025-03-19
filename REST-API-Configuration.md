@@ -109,6 +109,30 @@ Gets the current duration the Http Assets can be cached by a web browser
 ### User Permissions Required
 * `Configuration`
 
+## Set Assets Cache
+### Description
+Sets the current duration the Http Assets can be cached by a web browser 
+### URL
+`POST` `multiplug/configuration/assetscache`
+### Data
+* `Number` `days`
+* `Number` `hours`
+* `Number` `minutes`
+* `Number` `seconds`
+### JSON Response Example
+```
+{
+    "days": 0,
+    "hours": 1,
+    "minutes": 0,
+    "seconds": 0
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Configuration`
+
 ## Extensions
 ### Description
 Gets what action is taken on Extension handling
@@ -132,11 +156,74 @@ Gets what action is taken on Extension handling
 ### User Permissions Required
 * `Configuration`
 
+## Set Extensions
+### Description
+Gets what action is taken on Extension handling
+### URL
+`POST` `/multiplug/configuration/extensions`
+### Data
+* `Bool` `ExtensionsEnabledWhenInstalled` Optional
+* `Bool` `ExtensionsDisabledAfterUnhandledException` Optional
+* `String` `ExtensionsActionOnUnhandledException` Optional. Options: RestartDevice, RestartService, ShutdownDevice
+### JSON Response Example
+```
+{
+    "extensionsEnabledWhenInstalled": true,
+    "extensionsDisabledAfterUnhandledException": true,
+    "extensionsActionOnUnhandledException": "RestartDevice",
+    "extensionsActionsOnUnhandledException": [
+        "RestartDevice",
+        "RestartService",
+        "ShutdownDevice"
+    ]
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Configuration`
+
 ## Timeouts
 ### Description
 Gets the timeouts for the different actions applied to Extensions
 ### URL
 `GET` `/multiplug/configuration/timeouts`
+### JSON Response Example
+```
+{
+    "initialise": 5,
+    "load": 5,
+    "pause": 5,
+    "recipe": 5,
+    "save": 5,
+    "shutdown": 5,
+    "start": 5,
+    "unload": 5,
+    "isolation": false,
+    "razorCompileTime": 1
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Configuration`
+
+## Set Timeouts
+### Description
+Sets the timeouts for the different actions applied to Extensions
+### URL
+`POST` `/multiplug/configuration/timeouts`
+### Data
+* `Number` `Initialise` Optional
+* `Number` `Load` Optional
+* `Number` `Recipe` Optional
+* `Number` `Start` Optional
+* `Number` `Pause` Optional
+* `Number` `Save` Optional
+* `Number` `Shutdown` Optional
+* `Number` `Unload` Optional
+* `Bool` `Isolation` Optional
+* `Number` `RazorCompileTime` Optional. Options: 0 = Just In Time, 1 = On First Extension Use, 3 = Startup
 ### JSON Response Example
 ```
 {
