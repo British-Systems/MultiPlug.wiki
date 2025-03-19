@@ -29,21 +29,36 @@ Returns a list of Notifications
 ### URL
 `GET` `multiplug/notifications/list`
 ### Data
-`{file}` Replace for the file name
+* `{count}` The maximum number of notifications to return
+* `{page}` The Pagination is the division of the results. Minimum value should be 1
 ### JSON Response Example
 ```
-[
-  "400\t27062024152754",
-  "429\t27062024152754\t1.0.6.0",
-  "442\t27062024152754\t1.0.0.0",
-  "403\t27062024152754\t1.0.71.0",
-  "405\t27062024152754\t2.2.81.0",
-  "444\t27062024152754\t1.0.7.0",
-  "440\t27062024152754\t1.0.7.0",
-  "407\t27062024152754\t1.0.8.0",
-  "409\t27062024152754\t1.0.7.0",
-  "415\t27062024152754\t1.0.5.0"
-]
+{
+    "notifications": [
+        {
+            "id": "f33066c1-30b7-4900-bacc-a1d1f2155e0f",
+            "source": "MultiPlug.Ext.Demo",
+            "type": "Warning",
+            "assignedTo": null,
+            "time": "2025-03-19T13:25:48+00:00",
+            "message": "The Disk space is running low",
+            "href": "",
+            "sourceMuted": false,
+            "typeMuted": false
+        },
+        {
+            "id": "5e1cb6fb-c98e-4fc8-8852-a79c09850dcf",
+            "source": "MultiPlug.Ext.Demo",
+            "type": "Advisory",
+            "assignedTo": null,
+            "time": "2025-03-19T13:24:22+00:00",
+            "message": "Verbose logging is enabled. To prevent a performance reduction it is recommended to disable Verbose logging.",
+            "href": "",
+            "sourceMuted": false,
+            "typeMuted": false
+        }
+    ]
+}
 ```
 ### HTTP Response Codes
 * `200` `OK`
