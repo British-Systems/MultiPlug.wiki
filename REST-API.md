@@ -109,6 +109,7 @@ Permissions are User level
 
 ### [SSDP](REST-SSDP)
 * `GET` `multiplug/ssdp/`
+* `GET` `multiplug/ssdp/discover`
 
 ### [Actions](REST-Actions)
 * `POST` `multiplug/actions/deploy`
