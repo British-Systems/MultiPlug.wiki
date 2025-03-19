@@ -12,6 +12,6 @@ Multiplug instances will be listed in Windows My Network Places _formerly known 
 
  
 
-_**Also See**_
+### Also See
 
 * [REST API](https://github.com/British-Systems/MultiPlug/wiki/REST-SSDP#ssdp-discover) to discover other MultiPlug instances
