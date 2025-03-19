@@ -11,6 +11,6 @@
 ## Software Developers
 * [REST API](REST-API)
 * [Web Socket](Web-Socket)
-* [SSDP MultiPlug Network Discovery](SSDP)
+* [SSDP Network Discovery](SSDP)
 
 
