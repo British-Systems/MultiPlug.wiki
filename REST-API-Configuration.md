@@ -135,7 +135,7 @@ Sets the current duration the Http Assets can be cached by a web browser
 
 ## Extensions
 ### Description
-Gets what action is taken on Extension handling
+Gets what action is taken on different Extension events
 ### URL
 `GET` `/multiplug/configuration/extensions`
 ### JSON Response Example
@@ -158,7 +158,7 @@ Gets what action is taken on Extension handling
 
 ## Set Extensions
 ### Description
-Gets what action is taken on Extension handling
+Sets what action is taken on different Extension events
 ### URL
 `POST` `/multiplug/configuration/extensions`
 ### Data
