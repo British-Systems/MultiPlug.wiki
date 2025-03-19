@@ -75,8 +75,8 @@ Sets the MultiPlug localisation configuration
 ### URL
 `POST` `multiplug/configuration/localisation`
 ### Data
-* `String` `country`
-* `String` `language`
+* `String` `Country`
+* `String` `Language`
 ### JSON Response Example
 ```
 {
@@ -115,10 +115,10 @@ Sets the current duration the Http Assets can be cached by a web browser
 ### URL
 `POST` `multiplug/configuration/assetscache`
 ### Data
-* `Number` `days`
-* `Number` `hours`
-* `Number` `minutes`
-* `Number` `seconds`
+* `Number` `Days`
+* `Number` `Hours`
+* `Number` `Minutes`
+* `Number` `Seconds`
 ### JSON Response Example
 ```
 {
