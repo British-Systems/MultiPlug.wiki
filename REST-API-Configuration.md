@@ -2,7 +2,7 @@
 ## Index
 * [Configuration](#configuration)
 * [Localisation](#localisation)
-* [Localisation](#set-localisation)
+* [Set Localisation](#set-localisation)
 
 ## Configuration
 ### Description
