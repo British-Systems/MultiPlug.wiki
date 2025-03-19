@@ -1,13 +1,13 @@
 [<<- Back to REST API Home](REST-API)
 ## Index
-* [Configuration](#configuration)
-* [Localisation](#localisation)
+* [Get Configuration](#configuration)
+* [Get Localisation](#localisation)
 * [Set Localisation](#set-localisation)
-* [Assets Cache](#assets-cache)
+* [Get Assets Cache](#assets-cache)
 * [Set Assets Cache](#set-assets-cache)
-* [Extensions](#extensions)
+* [Get Extensions](#extensions)
 * [Set Extensions](#set-extensions)
-* [Timeouts](#timeouts)
+* [Get Timeouts](#timeouts)
 * [Set Timeouts](#set-timeouts)
 
 ## Configuration
