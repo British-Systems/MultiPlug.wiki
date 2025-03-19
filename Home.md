@@ -8,7 +8,7 @@
 * [Home Directories](Home-Directories)
 * [Discovery](Discovery)
 
-## Developers
+## Software Developers
 * [REST API](REST-API)
 * [Web Socket](Web-Socket)
 * [SSDP](SSDP)
