@@ -30,6 +30,8 @@ Permissions are User level
 * `Diagnostics: List or View Logs`
 * `Housekeeping: List or View Files`
 * `Housekeeping: Delete Files`
+* `Notifications: View`
+* `Notifications: Edit`
 
 ## REST URLs
 
@@ -39,6 +41,9 @@ Permissions are User level
 ### [Configuration](REST-API-Configuration)
 * `GET` `multiplug/configuration`
 * `GET` `POST` `multiplug/configuration/localisation`
+* `GET` `POST` `multiplug/configuration/extensions`
+* `GET` `POST` `multiplug/configuration/assetscache`
+* `GET` `POST` `multiplug/configuration/timeouts`
 
 ### [Extensions](REST-API-Extensions)
 * `GET` `multiplug/extensions`
@@ -133,3 +138,10 @@ Permissions are User level
 * `GET` `multiplug/housekeeping/files/extensions/{extension}/view/{file}`
 * `POST` `multiplug/housekeeping/files/extensions/{extension}/delete/{file}`
 
+### [Notifications](REST-API-Notifications)
+* `GET` `multiplug/notifications/count`
+* `POST` `multiplug/notifications/delete`
+* `POST` `multiplug/notifications/mute`
+* `POST` multiplug/notifications/unmute`
+* `POST` multiplug/notifications/muted`
+* `GET` `multiplug/notifications/list`
