@@ -3,6 +3,12 @@
 * [Configuration](#configuration)
 * [Localisation](#localisation)
 * [Set Localisation](#set-localisation)
+* [Assets Cache](#assets-cache)
+* [Set Assets Cache](#set-assets-cache)
+* [Extensions](#extensions)
+* [Set Extensions](#set-extensions)
+* [Timeouts](#timeouts)
+* [Set Timeouts](#set-timeouts)
 
 ## Configuration
 ### Description
