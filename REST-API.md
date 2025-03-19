@@ -140,6 +140,7 @@ Permissions are User level
 
 ### [Notifications](REST-API-Notifications)
 * `GET` `multiplug/notifications/count`
+* `GET` `multiplug/notifications/list`
 * `POST` `multiplug/notifications/delete`
 * `POST` `multiplug/notifications/mute`
 * `POST` `multiplug/notifications/unmute`
