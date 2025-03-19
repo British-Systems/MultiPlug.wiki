@@ -29,8 +29,8 @@ Returns a list of Notifications
 ### URL
 `GET` `multiplug/notifications/list`
 ### Data
-* `number` `count` The maximum number of notifications to return
-* `number` `page` The division of all the notifications for Pagination. Minimum value should be 1
+* `Number` `count` The maximum number of notifications to return
+* `Number` `page` The division of all the notifications for Pagination. Minimum value should be 1
 ### JSON Response Example
 ```
 {
@@ -71,11 +71,16 @@ Deletes the file
 ### URL
 `POST` `multiplug/notifications/delete`
 ### Data
-`{file}` Replace for the file name
-
+`String` `Id` The ID of the Notification
+### JSON Response Example
+```
+{
+    "count": 2
+}
+```
 ### HTTP Response Codes
 * `200` `OK`
-* `400` `BadRequest`
+* `400` `Bad Request`
 ### User Permissions Required
 * `Notifications: Edit`
 
@@ -84,34 +89,12 @@ Deletes the file
 Mutes a Notification by ID
 ### URL
 `POST` `multiplug/notifications/mute`
-* `{extension}` Replace for the Extension Assembly name
-### JSON Response Example
-```
-[
-  {
-    "fullName": "Extension.Domain.MultiPlug.Ext.Hermes.EN.def",
-    "orphan": true
-  },
-  {
-    "fullName": "Extension.Domain.MultiPlug.Ext.Hermes.log",
-    "orphan": true
-  },
-  {
-    "fullName": "Global.log",
-    "orphan": false
-  },
-  {
-    "fullName": "lan1.log",
-    "orphan": false
-  },
-  {
-    "fullName": "MultiPlug.Ext.Hermes.EN.def",
-    "orphan": true
-  }
-]
-```
+### Data
+* `String` `source` The Source, normally being a Extension name as MultiPlug.Ext.Example
+* `String` `type` The Notification type, which is Source defined.
 ### HTTP Response Codes
 * `200` `OK`
+* `400` `Bad Request`
 ### User Permissions Required
 * `Notifications: Edit`
 
@@ -121,24 +104,12 @@ Unmutes a Notification by ID
 ### URL
 `POST` `multiplug/notifications/unmute`
 ### Data
-* `{extension}` Replace for the Extension Assembly name
-* `{file}` Replace for the file name
-### JSON Response Example
-```
-[
-  "0\t17102021113218\tMultiPlug.Ext.Hermes.EN.def",
-  "23,28062021142102",
-  "23,28062021143930",
-  "23,28062021152938",
-  "23,28062021153316",
-  "23,28062021154125",
-  "23,28062021161923",
-  "23\t25042022205439",
-  "23\t25042022205710"
-]
+* `String` `source` The Source, normally being a Extension name as MultiPlug.Ext.Example
+* `String` `type` The Notification type, which is Source defined.
 ```
 ### HTTP Response Codes
 * `200` `OK`
+* `400` `Bad Request`
 ### User Permissions Required
 * `Notifications: Edit`
 
