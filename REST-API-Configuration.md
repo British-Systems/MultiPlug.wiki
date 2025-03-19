@@ -89,3 +89,70 @@ Sets the MultiPlug localisation configuration
 * `400` `Bad Request`
 ### User Permissions Required
 * `Localisation`
+
+## Assets Cache
+### Description
+Gets the current duration the Http Assets can be cached by a web browser 
+### URL
+`GET` `multiplug/configuration/assetscache`
+### JSON Response Example
+```
+{
+    "days": 0,
+    "hours": 1,
+    "minutes": 0,
+    "seconds": 0
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Configuration`
+
+## Extensions
+### Description
+Gets what action is taken on Extension handling
+### URL
+`GET` `/multiplug/configuration/extensions`
+### JSON Response Example
+```
+{
+    "extensionsEnabledWhenInstalled": true,
+    "extensionsDisabledAfterUnhandledException": true,
+    "extensionsActionOnUnhandledException": "RestartDevice",
+    "extensionsActionsOnUnhandledException": [
+        "RestartDevice",
+        "RestartService",
+        "ShutdownDevice"
+    ]
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Configuration`
+
+## Timeouts
+### Description
+Gets the timeouts for the different actions applied to Extensions
+### URL
+`GET` `/multiplug/configuration/timeouts`
+### JSON Response Example
+```
+{
+    "initialise": 5,
+    "load": 5,
+    "pause": 5,
+    "recipe": 5,
+    "save": 5,
+    "shutdown": 5,
+    "start": 5,
+    "unload": 5,
+    "isolation": false,
+    "razorCompileTime": 1
+}
+```
+### HTTP Response Codes
+* `200` `OK`
+### User Permissions Required
+* `Configuration`
