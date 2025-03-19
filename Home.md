@@ -1,4 +1,4 @@
-# Webpage
+## Brochure Web Site
 * The home of MultiPlug is [multiplug.app](https://www.multiplug.app)
 ## Documentation
 * [Installation](Installation)
