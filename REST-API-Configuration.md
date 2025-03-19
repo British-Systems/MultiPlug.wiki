@@ -12,7 +12,7 @@
 
 ## Configuration
 ### Description
-The MultiPlug Configuration
+Returns the MultiPlug Configuration
 ### URL
 `GET` `multiplug/configuration`
 ### JSON Response Example
@@ -92,7 +92,7 @@ Sets the MultiPlug localisation configuration
 
 ## Assets Cache
 ### Description
-Gets the current duration the Http Assets can be cached by a web browser 
+Returns the current duration the Http Assets can be cached by a web browser 
 ### URL
 `GET` `multiplug/configuration/assetscache`
 ### JSON Response Example
@@ -135,7 +135,7 @@ Sets the current duration the Http Assets can be cached by a web browser
 
 ## Extensions
 ### Description
-Gets what action is taken on different Extension events
+Returns what actions are taken on different Extension events
 ### URL
 `GET` `/multiplug/configuration/extensions`
 ### JSON Response Example
@@ -158,7 +158,7 @@ Gets what action is taken on different Extension events
 
 ## Set Extensions
 ### Description
-Sets what action is taken on different Extension events
+Sets what actions are taken on different Extension events
 ### URL
 `POST` `/multiplug/configuration/extensions`
 ### Data
