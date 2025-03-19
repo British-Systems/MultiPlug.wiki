@@ -6,9 +6,7 @@
 `urn:schemas-upnp-org:service:MultiPlug:1`
 
 #### Windows My Network Places
-(formerly known as Network Neighborhood)
-
-Multiplug instances will be listed in Windows My Network Places
+Multiplug instances will be listed in Windows My Network Places _formerly known as Network Neighborhood_
  
 ![image](https://github.com/user-attachments/assets/86b1c056-f44d-4da2-a0fb-64a2a95fefc6)
 
